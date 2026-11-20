@@ -11,8 +11,23 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'out');
 
 if (!fs.existsSync(path.join(OUT, 'index.html'))) {
-  console.error('postbuild: out/index.html not found — did `next build` run with output: "export"?');
-  process.exit(1);
+  // Some hosts (e.g. Hostinger's Next.js preset) change the Next config during
+  // their build. If the static export landed in another folder, move it to out/.
+  const candidates = ['.next', 'build', 'dist'].map((d) => path.join(ROOT, d));
+  const found = candidates.find((d) => fs.existsSync(path.join(d, 'index.html')) && fs.existsSync(path.join(d, '_next')));
+  if (found) {
+    console.log(`postbuild: static export found in ${path.relative(ROOT, found)}/ — copying to out/`);
+    fs.cpSync(found, OUT, { recursive: true });
+  } else {
+    console.error('postbuild: out/index.html not found — did `next build` run with output: "export"?');
+    const list = (d) => (fs.existsSync(d) ? fs.readdirSync(d).join(', ') : '(missing)');
+    console.error('postbuild: project root:', list(ROOT));
+    console.error('postbuild: .next/:', list(path.join(ROOT, '.next')));
+    const cfg = ['next.config.ts', 'next.config.js', 'next.config.mjs'].find((f) => fs.existsSync(path.join(ROOT, f)));
+    if (cfg) console.error(`postbuild: ${cfg}:\n` + fs.readFileSync(path.join(ROOT, cfg), 'utf8'));
+    console.error('postbuild: NODE_ENV=%s NEXT_* env: %s', process.env.NODE_ENV, Object.keys(process.env).filter((k) => k.startsWith('NEXT')).join(', '));
+    process.exit(1);
+  }
 }
 
 const esc = (s) => s.replace(/[.^$*+?()[\]{}|]/g, (c) => String.fromCharCode(92) + c);
