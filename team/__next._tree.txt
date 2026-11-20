@@ -5,11 +5,11 @@
 :HL["/_next/static/media/ce401babc0566bc1-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/dd994fbf464986f0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e97026df054cf2a3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/c352e3927c500dce.css","style"]
+:HL["/_next/static/css/51287e8c34aa1014.css","style"]
 :HL["/images/brand/logo-ar-200.webp","image",{"imageSrcSet":"/images/brand/logo-ar-200.webp 1x, /images/brand/logo-ar-400.webp 2x"}]
 :HL["/images/team/jassim-al-hammadi-640.webp","image",{"imageSrcSet":"/images/team/jassim-al-hammadi-320.webp 320w, /images/team/jassim-al-hammadi-640.webp 640w","imageSizes":"(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw","fetchPriority":"high"}]
 :HL["/images/team/daniel-elsadany-640.webp","image",{"imageSrcSet":"/images/team/daniel-elsadany-320.webp 320w, /images/team/daniel-elsadany-640.webp 640w","imageSizes":"(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw","fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"team","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(ar)","h":48,"c":"$Q2"}]]
-0:{"b":"4G6qYSh4RNBbnpxNc3CBx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JQxR5A2B6PqqduyJDi81n","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
