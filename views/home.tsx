@@ -58,31 +58,31 @@ export function homeRoute(locale: Locale) {
               aria-hidden="true"
               className="glow-orb bg-gold-500/25 pointer-events-none absolute -z-10 h-96 w-96 rounded-full blur-3xl ltr:-left-24 rtl:-right-24 bottom-0"
             />
-            <div className="mx-auto grid min-h-[78svh] max-w-7xl items-center gap-10 px-4 py-16 md:min-h-[640px] lg:grid-cols-[minmax(0,1fr)_400px] lg:px-6">
+            <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 pt-10 pb-12 md:min-h-[640px] md:gap-10 md:py-16 lg:grid-cols-[minmax(0,1fr)_400px] lg:px-6">
               <div>
               <p className="anim-in text-gold-400 text-base font-bold md:text-lg">{c.hero.eyebrow}</p>
-              <h1 className="anim-slide font-display mt-4 max-w-3xl text-[2rem] leading-[1.25] font-extrabold md:text-5xl md:leading-[1.2]">
+              <h1 className="anim-slide font-display mt-3 max-w-3xl text-[1.75rem] leading-[1.3] font-extrabold md:mt-4 md:text-5xl md:leading-[1.2]">
                 {c.hero.title}
               </h1>
-              <span aria-hidden="true" className="anim-line from-gold-500 to-gold-300 mt-6 block h-1 w-24 rounded-full bg-gradient-to-r" />
-              <p className="anim-in mt-5 max-w-2xl text-lg leading-8 text-white/85" style={{ '--d': '120ms' } as React.CSSProperties}>
+              <span aria-hidden="true" className="anim-line from-gold-500 to-gold-300 mt-5 block md:mt-6 h-1 w-24 rounded-full bg-gradient-to-r" />
+              <p className="anim-in mt-4 max-w-2xl text-base leading-8 text-white/85 md:mt-5 md:text-lg" style={{ '--d': '120ms' } as React.CSSProperties}>
                 {c.hero.lead}
               </p>
-              <ul className="anim-in mt-6 grid max-w-2xl gap-2 sm:grid-cols-1" style={{ '--d': '220ms' } as React.CSSProperties}>
+              <ul className="anim-in mt-5 hidden max-w-2xl gap-2 sm:grid md:mt-6" style={{ '--d': '220ms' } as React.CSSProperties}>
                 {c.hero.highlights.map((h) => (
                   <li key={h} className="flex items-center gap-2 text-white/90">
                     <CheckIcon className="text-gold-400 shrink-0" /> {h}
                   </li>
                 ))}
               </ul>
-              <div className="anim-in mt-8 flex flex-wrap gap-3" style={{ '--d': '320ms' } as React.CSSProperties} data-track-location="hero">
+              <div className="anim-in mt-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap md:mt-8" style={{ '--d': '320ms' } as React.CSSProperties} data-track-location="hero">
                 <Link href="#contact-form" data-track="consultation_cta_click" className="btn btn-gold shine">
                   {t.cta.consult}
                 </Link>
                 <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
                   <WhatsAppIcon /> {t.cta.whatsapp}
                 </a>
-                <a href={`tel:${business.phone}`} className="btn btn-outline-light">
+                <a href={`tel:${business.phone}`} className="btn btn-outline-light hidden sm:inline-flex">
                   <PhoneIcon /> <span dir="ltr">{business.phoneDisplay}</span>
                 </a>
               </div>
@@ -119,25 +119,25 @@ export function homeRoute(locale: Locale) {
 
           {/* Intro + client categories */}
           <section className="bg-navy-900 text-white">
-            <div className="mx-auto max-w-7xl px-4 py-16 lg:px-6">
-              <div className="reveal mx-auto max-w-3xl text-center">
+            <div className="mx-auto max-w-7xl px-4 py-12 md:py-16 lg:px-6">
+              <div className="reveal mx-auto max-w-3xl md:text-center">
                 <h2 className="font-display text-gold-300 text-3xl font-bold md:text-4xl">{c.intro.title}</h2>
-                {c.intro.paragraphs.map((p) => (
-                  <p key={p} className="mt-5 text-lg leading-8 text-white/80">
+                {c.intro.paragraphs.map((p, i) => (
+                  <p key={p} className={`mt-4 text-base leading-8 text-white/80 md:mt-5 md:block md:text-lg ${i > 0 ? 'hidden' : ''}`}>
                     {p}
                   </p>
                 ))}
               </div>
-              <ul className="reveal-stagger mt-12 grid gap-4 sm:grid-cols-3">
+              <ul className="reveal-stagger mt-8 grid gap-3 sm:grid-cols-3 md:mt-12 md:gap-4">
                 {c.categories.map((cat) => {
                   const Icon = CATEGORY_ICONS[cat.anchor];
                   return (
                     <li key={cat.anchor}>
                       <Link
                         href={`${l(paths.services)}#${cat.anchor}`}
-                        className="group bg-navy-800/60 hover:border-gold-500 flex items-center gap-4 rounded-2xl border border-white/10 p-5 transition-[border-color,transform] duration-300 hover:-translate-y-1"
+                        className="group bg-navy-800/60 hover:border-gold-500 flex items-center gap-4 rounded-2xl border border-white/10 p-4 transition md:p-5-[border-color,transform] duration-300 hover:-translate-y-1"
                       >
-                        <span className="bg-gold-500/15 text-gold-300 group-hover:bg-gold-500 group-hover:text-navy-950 grid h-14 w-14 shrink-0 place-items-center rounded-xl text-3xl transition-colors duration-300">
+                        <span className="bg-gold-500/15 text-gold-300 group-hover:bg-gold-500 group-hover:text-navy-950 grid h-12 w-12 shrink-0 place-items-center rounded-xl text-2xl transition-colors md:h-14 md:w-14 md:text-3xl duration-300">
                           <Icon />
                         </span>
                         <span className="text-lg font-bold">{cat.title}</span>
@@ -151,14 +151,14 @@ export function homeRoute(locale: Locale) {
           </section>
 
           {/* Featured services */}
-          <section className="mx-auto max-w-7xl px-4 py-16 lg:px-6">
+          <section className="mx-auto max-w-7xl px-4 py-12 md:py-16 lg:px-6">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <h2 className="section-title">{c.servicesTitle}</h2>
               <Link href={l(paths.services)} className="text-navy-800 hover:text-gold-700 inline-flex items-center gap-2 font-bold">
                 {t.cta.viewAllServices} <ArrowIcon />
               </Link>
             </div>
-            <div className="reveal-stagger mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="reveal-stagger mt-6 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
               {featuredServiceSlugs.map((slug) => {
                 const s = getService(slug)!;
                 return (
@@ -177,16 +177,16 @@ export function homeRoute(locale: Locale) {
 
           {/* About */}
           <section className="bg-white">
-            <div className="reveal-stagger mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 lg:grid-cols-2 lg:px-6">
+            <div className="reveal-stagger mx-auto grid max-w-7xl items-center gap-8 px-4 py-12 md:gap-10 md:py-16 lg:grid-cols-2 lg:px-6">
               <ResponsiveImage
                 imageKey="home/about"
                 alt=""
                 sizes="(min-width: 1024px) 600px, 100vw"
-                className="aspect-square w-full rounded-3xl object-cover shadow-[var(--shadow-lift)] lg:aspect-[4/5]"
+                className="aspect-[16/10] w-full rounded-3xl object-cover shadow-[var(--shadow-lift)] sm:aspect-square lg:aspect-[4/5]"
               />
               <div>
                 <h2 className="section-title">{c.about.title}</h2>
-                <p className="text-ink/85 mt-5 text-lg leading-8">{c.intro.paragraphs[0]}</p>
+                <p className="text-ink/85 mt-5 hidden text-lg leading-8 md:block">{c.intro.paragraphs[0]}</p>
                 <p className="text-ink/85 mt-4 leading-8">{c.about.lead}</p>
                 <details className="group mt-4">
                   <summary className="text-navy-800 decoration-gold-500 inline-flex cursor-pointer font-bold underline decoration-2 underline-offset-4">
@@ -211,7 +211,7 @@ export function homeRoute(locale: Locale) {
 
           {/* Values */}
           <section className="bg-navy-900 text-white">
-            <div className="reveal-stagger mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 lg:grid-cols-2 lg:px-6">
+            <div className="reveal-stagger mx-auto grid max-w-7xl items-center gap-8 px-4 py-12 md:gap-10 md:py-16 lg:grid-cols-2 lg:px-6">
               <div>
                 <h2 className="font-display text-gold-300 text-3xl font-bold md:text-4xl">{c.values.title}</h2>
                 <p className="mt-5 text-lg leading-8">{c.values.lead}</p>
@@ -229,27 +229,27 @@ export function homeRoute(locale: Locale) {
                 imageKey="home/partner"
                 alt=""
                 sizes="(min-width: 1024px) 600px, 100vw"
-                className="border-gold-500 aspect-[4/3] w-full rounded-3xl border-2 object-cover"
+                className="border-gold-500 hidden aspect-[4/3] w-full rounded-3xl border-2 object-cover sm:block"
               />
             </div>
           </section>
 
           {/* FAQ */}
-          <section className="mx-auto grid max-w-7xl gap-10 px-4 py-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:px-6">
+          <section className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:py-16 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:px-6">
             <ResponsiveImage
               imageKey="home/faq"
               alt=""
               sizes="(min-width: 1024px) 480px, 100vw"
               className="hidden aspect-square w-full rounded-3xl object-cover shadow-[var(--shadow-card)] lg:block"
             />
-            <div className="reveal -mt-10">
+            <div className="reveal lg:-mt-10">
               <Faq title={c.faq.title} items={c.faq.items} name="home-faq" />
             </div>
           </section>
 
           {/* Articles & news */}
           <section className="bg-white">
-            <div className="mx-auto max-w-7xl px-4 py-16 lg:px-6">
+            <div className="mx-auto max-w-7xl px-4 py-12 md:py-16 lg:px-6">
               <div className="flex flex-wrap items-end justify-between gap-4">
                 <h2 className="section-title">
                   {c.articlesTitle} · {c.newsTitle}
@@ -263,7 +263,7 @@ export function homeRoute(locale: Locale) {
                   </Link>
                 </div>
               </div>
-              <div className="reveal-stagger mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="reveal-stagger mt-6 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
                 {posts.slice(0, 6).map((p) => (
                   <PostCard key={p.slug} locale={locale} post={p} />
                 ))}

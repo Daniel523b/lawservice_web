@@ -20,7 +20,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   return (
     <header className="header-scroll bg-navy-900/97 sticky top-0 z-50 border-b border-white/5 shadow-[0_4px_20px_rgb(0_0_0/0.25)] backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 md:h-20 lg:px-6">
-        <Link href={localePath(locale, '/')} className="flex shrink-0 items-center" aria-label={business.name[locale]}>
+        <Link href={localePath(locale, '/')} className="flex min-w-0 shrink-0 items-center gap-2.5" aria-label={business.name[locale]}>
           {/* eslint-disable-next-line @next/next/no-img-element -- pre-optimised static asset */}
           <img
             src={`/images/brand/logo-${locale}-200.webp`}
@@ -30,6 +30,9 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             alt=""
             className="h-12 w-auto md:h-16"
           />
+          <span aria-hidden="true" className="text-gold-300 font-display text-[0.95rem] leading-tight font-bold lg:hidden">
+            {business.shortName[locale]}
+          </span>
         </Link>
 
         <DesktopNav items={nav} label={t.nav.mainNav} allServicesLabel={t.cta.viewAllServices} />

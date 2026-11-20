@@ -53,16 +53,16 @@ export function PostCard({ locale, post }: { locale: Locale; post: Post }) {
   return (
     <Link
       href={localePath(locale, postPath(post.kind, post.slug))}
-      className="card-gold group border-navy-900/10 hover:border-gold-500/60 flex h-full flex-col overflow-hidden rounded-2xl border bg-white shadow-[var(--shadow-card)] transition-[box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:shadow-[var(--shadow-lift)]"
+      className="card-gold group border-navy-900/10 hover:border-gold-500/60 flex h-full flex-row overflow-hidden rounded-2xl border bg-white shadow-[var(--shadow-card)] transition-[box-shadow,transform] duration-300 sm:flex-col hover:-translate-y-0.5 hover:shadow-[var(--shadow-lift)]"
     >
-      <div className="bg-navy-100 aspect-[16/9] overflow-hidden">
-        <ResponsiveImage imageKey={post.image} alt="" sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+      <div className="bg-navy-100 aspect-square w-28 shrink-0 overflow-hidden sm:aspect-[16/9] sm:w-auto">
+        <ResponsiveImage imageKey={post.image} alt="" sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 112px" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
       </div>
-      <div className="flex flex-1 flex-col p-5">
-        <p className="eyebrow">{post.kind === 'article' ? t.nav.articles : t.nav.news}</p>
-        <h3 className="text-navy-900 mt-2 text-lg leading-snug font-bold">{doc.title}</h3>
-        <p className="text-muted mt-2 line-clamp-3 text-[0.95rem] leading-7">{doc.description}</p>
-        <span className="text-gold-700 mt-auto inline-flex items-center gap-2 pt-4 text-sm font-bold">
+      <div className="flex min-w-0 flex-1 flex-col justify-center p-4 sm:justify-start sm:p-5">
+        <p className="eyebrow text-xs sm:text-sm">{post.kind === 'article' ? t.nav.articles : t.nav.news}</p>
+        <h3 className="text-navy-900 mt-1 line-clamp-3 text-base leading-snug font-bold sm:mt-2 sm:line-clamp-none sm:text-lg">{doc.title}</h3>
+        <p className="text-muted mt-2 hidden text-[0.95rem] leading-7 sm:line-clamp-3">{doc.description}</p>
+        <span className="text-gold-700 hidden items-center gap-2 pt-4 text-sm font-bold sm:mt-auto sm:inline-flex">
           {t.cta.readMore} <ArrowIcon />
         </span>
       </div>

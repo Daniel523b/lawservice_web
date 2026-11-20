@@ -91,28 +91,30 @@ export function HowItWorks({ locale }: { locale: Locale }) {
   return (
     <section className="bg-navy-950 relative overflow-hidden text-white" aria-labelledby="how-it-works">
       <div aria-hidden="true" className="glow-orb bg-gold-500/20 pointer-events-none absolute top-0 h-80 w-80 rounded-full blur-3xl ltr:-right-20 rtl:-left-20" />
-      <div className="relative mx-auto max-w-7xl px-4 py-16 lg:px-6">
+      <div className="relative mx-auto max-w-7xl px-4 py-12 md:py-16 lg:px-6">
         <div className="reveal max-w-2xl">
           <h2 id="how-it-works" className="font-display text-gold-300 text-3xl font-bold md:text-4xl">
             {t.convert.stepsTitle}
           </h2>
           <p className="mt-3 text-lg text-white/75">{t.convert.stepsLead}</p>
         </div>
-        <ol className="reveal-stagger mt-10 grid gap-6 md:grid-cols-3">
+        <ol className="reveal-stagger mt-8 grid gap-3 md:mt-10 md:grid-cols-3 md:gap-6">
           {t.convert.steps.map((step, i) => (
-            <li key={step.title} className="hover:border-gold-500/60 relative rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition-colors">
-              <span className="from-gold-500 to-gold-300 text-navy-950 grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br text-xl font-extrabold">
+            <li key={step.title} className="hover:border-gold-500/60 relative flex gap-4 rounded-3xl border border-white/10 bg-white/[0.04] p-5 transition-colors md:block md:p-6">
+              <span className="from-gold-500 to-gold-300 text-navy-950 grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-lg font-extrabold md:h-12 md:w-12 md:rounded-2xl md:text-xl">
                 {i + 1}
               </span>
-              <h3 className="mt-5 text-xl font-bold">{step.title}</h3>
-              <p className="mt-2 leading-7 text-white/75">{step.text}</p>
+              <div>
+                <h3 className="text-lg font-bold md:mt-5 md:text-xl">{step.title}</h3>
+                <p className="mt-1 leading-7 text-white/75 md:mt-2">{step.text}</p>
+              </div>
               {i < 2 ? (
                 <ArrowIcon aria-hidden="true" className="text-gold-500/60 absolute top-9 hidden text-2xl md:block ltr:-right-5 rtl:-left-5" />
               ) : null}
             </li>
           ))}
         </ol>
-        <div className="reveal mt-10 flex flex-wrap gap-3" data-track-location="how_it_works">
+        <div className="reveal mt-8 flex flex-wrap gap-3 md:mt-10" data-track-location="how_it_works">
           <a href={whatsappTopicUrl(t.convert)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
             <WhatsAppIcon /> {t.cta.whatsappLong}
           </a>
