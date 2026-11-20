@@ -13,7 +13,7 @@ Requires **Node.js 24 LTS** (≥ 22.12; Node 20 is end-of-life and current tooli
 npm ci
 npm run dev          # http://localhost:3000 (development)
 npm run build        # production static export → out/ (+ out/.htaccess)
-npm start            # serve out/ like production on http://localhost:4173
+npm run preview      # serve out/ like production on http://localhost:4173
 ```
 
 | Script | What it does |
@@ -24,7 +24,7 @@ npm start            # serve out/ like production on http://localhost:4173
 | `npm run test:e2e` | Playwright against the built site (run `npm run build` first; `npx playwright install chromium` once) |
 | `npm run test:all` | All of the above in order |
 | `npm run images` | Re-generate optimised WebP images (runs automatically before `build`) |
-| `npm run lighthouse` | Lighthouse mobile + desktop against `npm start` → `reports/` |
+| `npm run lighthouse` | Lighthouse mobile + desktop against `npm run preview` → `reports/` |
 
 ## Project structure
 

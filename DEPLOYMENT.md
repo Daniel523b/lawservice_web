@@ -22,7 +22,7 @@ Requirements: **Node.js 24 LTS** (≥ 22.12). The build machine needs internet a
 npm ci
 cp .env.example .env.local      # optional; defaults are the production values
 npm run build                   # optimises images → next build → writes out/.htaccess
-npm start                       # local preview of out/ on http://localhost:4173 (same redirects/headers)
+npm run preview                 # local preview of out/ on http://localhost:4173 (same redirects/headers)
 npm run test:all                # lint, typecheck, unit, build, E2E
 ```
 
@@ -84,7 +84,7 @@ If the firm later wants a real form backend (email delivery, CRM), the app can r
 ## Option: Hostinger Node.js hosting (GitHub import)
 
 Used when the site is deployed from hPanel's Node.js "import from GitHub" flow instead of plain `public_html` hosting.
-The site is still a static export; a tiny dependency-free Node server (`scripts/serve-static.mjs --production`)
+The site is still a static export; a tiny dependency-free Node server (`npm start` = `scripts/serve-static.mjs --production`)
 serves `out/` with the same 301 redirects, security headers (incl. HSTS), http → https and www → apex rules as `.htaccess`.
 
 | Setting | Value |
@@ -93,8 +93,9 @@ serves `out/` with the same 301 redirects, security headers (incl. HSTS), http �
 | Framework preset | Next.js (or Other) |
 | Node version | 22.x or newer |
 | Root directory | `./` |
-| Build command | `npm ci --include=dev && npm run build` |
-| Start command | `npm run serve:prod` |
+| Build command | `npm run build` |
+| Output directory | `.next` (Hostinger default; the server reads `out/`) |
+| Start | Hostinger runs `npm start`, which runs the production server. For local preview use `npm run preview` |
 | Environment variables | none required (defaults: `https://lawservice.ae`, `GTM-WFM6WJHS`); never set `NEXT_PUBLIC_GTM_ID` to an empty value — that disables GTM |
 
 After deploying, check: `/` 200, `/en/` 200, `/about.html` → 301 `/about/`, `http://` and `www.` → 301 to `https://lawservice.ae/…`, `/.htaccess` 403, unknown URL → 404.

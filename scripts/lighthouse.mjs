@@ -3,7 +3,7 @@
  * Runs Lighthouse (mobile + desktop) against the local production preview and
  * writes a summary to reports/lighthouse-summary.json (+ HTML reports).
  *
- * Prerequisites: `npm run build`, then `npm start` (serves out/ on :4173) in
+ * Prerequisites: `npm run build`, then `npm run preview` (serves out/ on :4173) in
  * another terminal. Uses Playwright's Chromium unless CHROME_PATH is set.
  *
  * Note: GTM is blocked during the run (--block-gtm, default) so scores reflect
