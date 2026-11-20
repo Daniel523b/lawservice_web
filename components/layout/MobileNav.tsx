@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { ChevronDownIcon, CloseIcon, MenuIcon, PhoneIcon, WhatsAppIcon } from '@/components/icons';
 import { isGroup, type NavItem } from '@/lib/nav-types';
 import { normalizePath } from '@/lib/routes';
@@ -77,8 +78,10 @@ export function MobileNav({ items, labels, phone, whatsappHref, languageSwitch }
         <MenuIcon />
       </button>
 
-      {/* Rendered only while open: keeps ~130 hidden links out of every page load and hydration. */}
-      {open ? (
+      {/* Rendered only while open: keeps ~130 hidden links out of every page load and hydration.
+          Portalled to <body>: the sticky header uses backdrop-filter, which would otherwise make this
+          fixed panel size itself to the 64px header instead of the viewport. */}
+      {open ? createPortal(
       <div
         id="mobile-menu"
         ref={panelRef}
@@ -173,7 +176,8 @@ export function MobileNav({ items, labels, phone, whatsappHref, languageSwitch }
           </a>
           <div className="col-span-2 flex justify-center">{languageSwitch}</div>
         </div>
-      </div>
+      </div>,
+      document.body,
       ) : null}
     </div>
   );

@@ -155,7 +155,7 @@ const ar = {
     label: 'إعدادات الخصوصية',
     policy: 'سياسة الخصوصية',
   },
-  language: { switchTo: 'English', switchLabel: 'View this page in English' },
+  language: { short: 'EN', switchTo: 'English', switchLabel: 'View this page in English' },
   notFound: {
     title: 'الصفحة غير موجودة',
     text: 'عذرًا، لم نتمكن من العثور على الصفحة المطلوبة. ربما تم نقلها أو تغيير عنوانها.',
@@ -311,7 +311,7 @@ const en: Dictionary = {
     label: 'Privacy settings',
     policy: 'Privacy policy',
   },
-  language: { switchTo: 'العربية', switchLabel: 'عرض هذه الصفحة باللغة العربية' },
+  language: { short: 'ع', switchTo: 'العربية', switchLabel: 'عرض هذه الصفحة باللغة العربية' },
   notFound: {
     title: 'Page not found',
     text: 'Sorry, we could not find the page you requested. It may have been moved or renamed.',

@@ -93,6 +93,10 @@ test.describe('mobile navigation', () => {
     await toggle.click();
     const dialog = page.getByRole('dialog', { name: 'القائمة' });
     await expect(dialog).toBeVisible();
+    // The panel must cover the viewport (a backdrop-filter ancestor once shrank it to the header).
+    const box = (await dialog.boundingBox())!;
+    expect(box.y).toBe(0);
+    expect(box.height).toBeGreaterThanOrEqual(840);
     await expect(page.getByRole('button', { name: 'إغلاق القائمة' })).toBeFocused();
     expect(await page.evaluate(() => document.body.style.overflow)).toBe('hidden');
     await page.keyboard.press('Escape');
@@ -106,6 +110,16 @@ test.describe('mobile navigation', () => {
     await expect(page).toHaveURL(/\/services\/forgery\/$/);
     await expect(dialog).toBeHidden();
     expect(errors).toEqual([]);
+  });
+
+  test('language can be switched from the header without opening the menu', async ({ page }) => {
+    await page.goto('/services/forgery/');
+    await page.locator('header').getByRole('link', { name: 'View this page in English' }).click();
+    await expect(page).toHaveURL(/\/en\/services\/forgery\/$/);
+    await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
+    await page.locator('header').getByRole('link', { name: 'عرض هذه الصفحة باللغة العربية' }).click();
+    await expect(page).toHaveURL(/\/services\/forgery\/$/);
+    await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   });
 });
 

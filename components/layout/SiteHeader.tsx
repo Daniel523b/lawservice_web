@@ -30,7 +30,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             alt=""
             className="h-12 w-auto md:h-16"
           />
-          <span aria-hidden="true" className="text-gold-300 font-display text-[0.95rem] leading-tight font-bold lg:hidden">
+          <span aria-hidden="true" className="text-gold-300 font-display max-w-[10rem] text-[0.95rem] leading-tight font-bold lg:hidden">
             {business.shortName[locale]}
           </span>
         </Link>
@@ -39,6 +39,9 @@ export function SiteHeader({ locale }: { locale: Locale }) {
 
         <div className="flex items-center gap-2">
           <div className="hidden lg:block">{switcher}</div>
+          <div className="lg:hidden">
+            <LanguageSwitcher label={t.language.short} ariaLabel={t.language.switchLabel} targetLang={target} className="px-2.5" />
+          </div>
           <a
             href={`tel:${business.phone}`}
             data-track-location="header"
