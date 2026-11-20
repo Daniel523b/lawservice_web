@@ -13,6 +13,7 @@
     "build": "next build --webpack",
     "postbuild": "node scripts/postbuild.mjs",
     "start": "node scripts/serve-static.mjs",
+    "serve:prod": "node scripts/serve-static.mjs --production",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

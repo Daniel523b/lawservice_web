@@ -80,3 +80,21 @@ Keep the previous `out/` build zipped with each release so any version can be re
 ## Changing to a Node.js deployment (only if needed)
 
 If the firm later wants a real form backend (email delivery, CRM), the app can run as a Node.js server instead: remove `output: 'export'`, move redirects/headers from `scripts/site-config.mjs` into `next.config.ts` (`redirects()`/`headers()`), add a Route Handler with server-side validation and rate limiting, and deploy on a Hostinger plan that supports Node.js applications (confirm availability and limits in hPanel for the specific plan). Until then, static hosting is simpler and safer.
+
+## Option: Hostinger Node.js hosting (GitHub import)
+
+Used when the site is deployed from hPanel's Node.js "import from GitHub" flow instead of plain `public_html` hosting.
+The site is still a static export; a tiny dependency-free Node server (`scripts/serve-static.mjs --production`)
+serves `out/` with the same 301 redirects, security headers (incl. HSTS), http → https and www → apex rules as `.htaccess`.
+
+| Setting | Value |
+|---|---|
+| Branch | `main` (not `hostinger-deploy`) |
+| Framework preset | Next.js (or Other) |
+| Node version | 22.x or newer |
+| Root directory | `./` |
+| Build command | `npm ci --include=dev && npm run build` |
+| Start command | `npm run serve:prod` |
+| Environment variables | none required (defaults: `https://lawservice.ae`, `GTM-WFM6WJHS`); never set `NEXT_PUBLIC_GTM_ID` to an empty value — that disables GTM |
+
+After deploying, check: `/` 200, `/en/` 200, `/about.html` → 301 `/about/`, `http://` and `www.` → 301 to `https://lawservice.ae/…`, `/.htaccess` 403, unknown URL → 404.
