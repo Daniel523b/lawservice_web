@@ -8,4 +8,4 @@
 :HL["/_next/static/css/c352e3927c500dce.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"VcJX3IF3V7dgb4i1TKwA6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hgBA2YNOXhRF9SDb9G0Gb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
