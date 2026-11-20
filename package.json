@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "next dev",
     "images": "node scripts/optimize-images.mjs",
-    "prebuild": "node scripts/optimize-images.mjs",
+    "prebuild": "node scripts/host-config-guard.mjs && node scripts/optimize-images.mjs",
     "build": "next build --webpack",
     "postbuild": "node scripts/postbuild.mjs",
     "start": "node scripts/serve-static.mjs --production",

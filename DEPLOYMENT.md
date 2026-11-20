@@ -99,3 +99,7 @@ serves `out/` with the same 301 redirects, security headers (incl. HSTS), http �
 | Environment variables | none required (defaults: `https://lawservice.ae`, `GTM-WFM6WJHS`); never set `NEXT_PUBLIC_GTM_ID` to an empty value — that disables GTM |
 
 After deploying, check: `/` 200, `/en/` 200, `/about.html` → 301 `/about/`, `http://` and `www.` → 301 to `https://lawservice.ae/…`, `/.htaccess` 403, unknown URL → 404.
+
+**Why it works with the Next.js preset:** Hostinger's preset renames `next.config.ts` to `<hash>.next.config.ts` and wraps it with `output: "standalone"`.
+`scripts/host-config-guard.mjs` (prebuild) restores the original static-export config, and `scripts/postbuild.mjs` writes a self-contained
+`.next/standalone/server.js` (static site + production server) — the file the preset starts. No settings need to be changed in hPanel.
