@@ -1,0 +1,8 @@
+[
+  { "slug": "criminal-and-civil-claims", "kind": "article", "image": "pages/articles", "related": ["criminal-cases", "civil-cases", "appeals-cassation"], "legacy": "/articles.html" },
+  { "slug": "influencer-legal-risks-uae", "kind": "article", "image": "pages/media-center", "related": ["cybercrime", "defamation", "intellectual-property"], "legacy": "/article1.html" },
+  { "slug": "bank-loan-default-uae", "kind": "news", "image": "services/claims-against-banks", "related": ["banking-cases", "claims-against-banks", "debt-collection"], "legacy": "/media-center.html" },
+  { "slug": "service-and-usage-charges-dubai", "kind": "news", "image": "services/real-estate-law", "related": ["real-estate-law", "rental-disputes"], "legacy": "/news1.html" },
+  { "slug": "artificial-intelligence-legal-framework-uae", "kind": "news", "image": "services/cybercrime", "related": ["cybercrime", "legal-consultations"], "legacy": "/news2.html" },
+  { "slug": "judicial-notifications-uae", "kind": "news", "image": "services/court-representation", "related": ["court-representation", "civil-cases", "appeals-cassation"], "legacy": "/news3.html" }
+]

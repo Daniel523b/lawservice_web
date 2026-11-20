@@ -1,0 +1,532 @@
+[
+  {
+    "id": 1,
+    "slug": "corporate-business-law",
+    "category": "business",
+    "title": {
+      "ar": "قانون الشركات والأعمال",
+      "en": "Corporate and Business Law"
+    },
+    "legacyImage": "قانون-الشركات-والأعمال.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "litigation-dispute-resolution",
+    "category": "disputes",
+    "title": {
+      "ar": "التقاضي وتسوية المنازعات",
+      "en": "Litigation and Dispute Resolution"
+    },
+    "legacyImage": "التقاضي-وتسوية-المنازعات.jpg"
+  },
+  {
+    "id": 3,
+    "slug": "contract-drafting",
+    "category": "business",
+    "title": {
+      "ar": "صياغة العقود والوثائق القانونية",
+      "en": "Drafting Contracts and Legal Documents"
+    },
+    "legacyImage": "صياغة-العقود-والوثائق-القانونية.jpg"
+  },
+  {
+    "id": 4,
+    "slug": "real-estate-law",
+    "category": "disputes",
+    "title": {
+      "ar": "قانون العقارات والنزاعات العقارية",
+      "en": "Real Estate Law and Property Disputes"
+    },
+    "legacyImage": "قانون-العقارات-والنزاعات-العقارية.jpg"
+  },
+  {
+    "id": 5,
+    "slug": "labour-employment-law",
+    "category": "individuals",
+    "title": {
+      "ar": "قانون العمل والعمال",
+      "en": "Labour and Employment Law"
+    },
+    "legacyImage": "قانون-العمل-والعمال.jpg"
+  },
+  {
+    "id": 6,
+    "slug": "criminal-cases",
+    "category": "criminal",
+    "title": {
+      "ar": "القضايا الجزائية",
+      "en": "Criminal Cases"
+    },
+    "legacyImage": "القضايا-الجزائية.jpg"
+  },
+  {
+    "id": 7,
+    "slug": "debt-collection",
+    "category": "disputes",
+    "title": {
+      "ar": "تحصيل الديون والمطالبات المالية",
+      "en": "Debt Collection and Financial Claims"
+    },
+    "legacyImage": "تحصيل-الديون-والمطالبات-المالية.jpg"
+  },
+  {
+    "id": 8,
+    "slug": "insurance-claims",
+    "category": "disputes",
+    "title": {
+      "ar": "الدعاوى التأمينية",
+      "en": "Insurance Claims"
+    },
+    "legacyImage": "الدعاوى-التأمينية.jpg"
+  },
+  {
+    "id": 9,
+    "slug": "claims-against-banks",
+    "category": "disputes",
+    "title": {
+      "ar": "دعاوى البنوك",
+      "en": "Claims Against Banks"
+    },
+    "legacyImage": "دعاوى-البنوك.jpg"
+  },
+  {
+    "id": 10,
+    "slug": "intellectual-property",
+    "category": "business",
+    "title": {
+      "ar": "حماية الملكية الفكرية",
+      "en": "Intellectual Property Protection"
+    },
+    "legacyImage": "حماية-الملكية-الفكرية.jpg"
+  },
+  {
+    "id": 11,
+    "slug": "notarization-legal-notices",
+    "category": "documents",
+    "title": {
+      "ar": "خدمات التوثيق والإنذارات القانونية",
+      "en": "Notarization and Legal Notices"
+    },
+    "legacyImage": "خدمات-التوثيق-والإنذارات-القانونية.jpg"
+  },
+  {
+    "id": 12,
+    "slug": "legal-consultations",
+    "category": "business",
+    "title": {
+      "ar": "الاستشارات القانونية للشركات والأفراد",
+      "en": "Legal Consultations for Companies and Individuals"
+    },
+    "legacyImage": "الإستشارات-القانونية-للشركات-والأفراد.jpg"
+  },
+  {
+    "id": 13,
+    "slug": "court-representation",
+    "category": "disputes",
+    "title": {
+      "ar": "التقاضي وتمثيل العملاء أمام المحاكم",
+      "en": "Litigation and Client Representation Before the Courts"
+    },
+    "legacyImage": "التقاضي-وتمثيل-العملاء-أمام-المحاكم.jpg"
+  },
+  {
+    "id": 14,
+    "slug": "commercial-cases",
+    "category": "disputes",
+    "title": {
+      "ar": "القضايا التجارية",
+      "en": "Commercial Cases"
+    },
+    "legacyImage": "القضايا-التجارية.jpg"
+  },
+  {
+    "id": 15,
+    "slug": "civil-cases",
+    "category": "disputes",
+    "title": {
+      "ar": "القضايا المدنية",
+      "en": "Civil Cases"
+    },
+    "legacyImage": "القضايا-المدنية.jpg"
+  },
+  {
+    "id": 16,
+    "slug": "pleading-courts-committees",
+    "category": "disputes",
+    "title": {
+      "ar": "الترافع أمام المحاكم واللجان",
+      "en": "Pleading Before Courts and Committees"
+    },
+    "legacyImage": "الترافع-أمام-المحاكم-واللجان.jpg"
+  },
+  {
+    "id": 17,
+    "slug": "enforcement-rights-recovery",
+    "category": "disputes",
+    "title": {
+      "ar": "التنفيذ الجبري وتحصيل الحقوق",
+      "en": "Enforcement and Recovery of Rights"
+    },
+    "legacyImage": "التنفيذ-الجبري-وتحصيل-الحقوق.jpg"
+  },
+  {
+    "id": 18,
+    "slug": "appeals-cassation",
+    "category": "disputes",
+    "title": {
+      "ar": "الطعون والاستئناف",
+      "en": "Appeals and Cassation"
+    },
+    "legacyImage": "الطعون-والاستئناف.jpg"
+  },
+  {
+    "id": 19,
+    "slug": "family-personal-status",
+    "category": "individuals",
+    "title": {
+      "ar": "قضايا الأحوال الشخصية والأسرة",
+      "en": "Personal Status and Family Cases"
+    },
+    "legacyImage": "قضايا-الأحوال-الشخصية-والأسرة.jpg"
+  },
+  {
+    "id": 20,
+    "slug": "inheritance-estates",
+    "category": "individuals",
+    "title": {
+      "ar": "قضايا التركات والمواريث",
+      "en": "Inheritance and Estate Cases"
+    },
+    "legacyImage": "قضايا-التركات-والمواريث.jpg"
+  },
+  {
+    "id": 21,
+    "slug": "rental-disputes",
+    "category": "disputes",
+    "title": {
+      "ar": "قضايا المنازعات الإيجارية",
+      "en": "Rental Disputes"
+    },
+    "legacyImage": "قضايا-المنازعات-الإيجارية.jpg"
+  },
+  {
+    "id": 22,
+    "slug": "arbitration",
+    "category": "disputes",
+    "title": {
+      "ar": "قضايا التحكيم",
+      "en": "Arbitration"
+    },
+    "legacyImage": "قضايا-التحكيم.jpg"
+  },
+  {
+    "id": 23,
+    "slug": "banking-cases",
+    "category": "disputes",
+    "title": {
+      "ar": "القضايا المصرفية",
+      "en": "Banking Cases"
+    },
+    "legacyImage": "القضايا-المصرفية.jpg"
+  },
+  {
+    "id": 24,
+    "slug": "medical-malpractice",
+    "category": "individuals",
+    "title": {
+      "ar": "قضايا الأخطاء الطبية",
+      "en": "Medical Malpractice Cases"
+    },
+    "legacyImage": "قضايا-الأخطاء-الطبية.jpg"
+  },
+  {
+    "id": 25,
+    "slug": "insolvency-bankruptcy",
+    "category": "business",
+    "title": {
+      "ar": "قضايا الإعسار والإفلاس",
+      "en": "Insolvency and Bankruptcy"
+    },
+    "legacyImage": "قضايا-الإعسار-والإفلاس.jpg"
+  },
+  {
+    "id": 26,
+    "slug": "administrative-cases",
+    "category": "disputes",
+    "title": {
+      "ar": "القضايا الإدارية",
+      "en": "Administrative Cases"
+    },
+    "legacyImage": "القضايا-الإدارية.jpg"
+  },
+  {
+    "id": 27,
+    "slug": "cybercrime",
+    "category": "criminal",
+    "title": {
+      "ar": "الجرائم الإلكترونية",
+      "en": "Cybercrime"
+    },
+    "legacyImage": "الجرائم-الإلكترونية.jpg"
+  },
+  {
+    "id": 28,
+    "slug": "company-formation-licensing",
+    "category": "business",
+    "title": {
+      "ar": "تأسيس الشركات والتراخيص",
+      "en": "Company Formation and Licensing"
+    },
+    "legacyImage": "تأسيس-الشركات-والتراخيص.jpg"
+  },
+  {
+    "id": 29,
+    "slug": "legal-translation",
+    "category": "documents",
+    "title": {
+      "ar": "الترجمة القانونية المعتمدة",
+      "en": "Certified Legal Translation"
+    },
+    "legacyImage": "الترجمة-القانونية-المعتمدة.jpg"
+  },
+  {
+    "id": 30,
+    "slug": "business-investor-services",
+    "category": "business",
+    "title": {
+      "ar": "الخدمات القانونية لرجال الأعمال والمستثمرين",
+      "en": "Legal Services for Business People and Investors"
+    },
+    "legacyImage": "الخدمات-القانونية-لرجال-الأعمال-والمستثمرين.jpg"
+  },
+  {
+    "id": 31,
+    "slug": "premium-services-hnwi",
+    "category": "business",
+    "title": {
+      "ar": "خدمات قانونية مميزة لرجال الأعمال الأثرياء",
+      "en": "Premium Legal Services for High-Net-Worth Business People"
+    },
+    "legacyImage": null
+  },
+  {
+    "id": 32,
+    "slug": "private-services-hnwi",
+    "category": "business",
+    "title": {
+      "ar": "خدمات قانونية خاصة لرجال الأعمال الأثرياء",
+      "en": "Private Legal Services for High-Net-Worth Business People"
+    },
+    "legacyImage": "خدمات-قانونية-خاصة-لرجال-الأعمال-الأثرياء (1).jpg"
+  },
+  {
+    "id": 33,
+    "slug": "family-business",
+    "category": "business",
+    "title": {
+      "ar": "خدمات الاستشارات القانونية للشركات العائلية",
+      "en": "Legal Consultancy for Family Businesses"
+    },
+    "legacyImage": "خدمات-الأستشارات-القانونية-للشركات-العائلية.jpg"
+  },
+  {
+    "id": 34,
+    "slug": "international-business",
+    "category": "business",
+    "title": {
+      "ar": "خدمات الاستشارات القانونية للأعمال الدولية",
+      "en": "Legal Consultancy for International Business"
+    },
+    "legacyImage": "خدمات-الأستشارات-القانونية-للأعمال-الدولية.jpg"
+  },
+  {
+    "id": 35,
+    "slug": "military-cases",
+    "category": "criminal",
+    "title": {
+      "ar": "القضايا العسكرية",
+      "en": "Military Cases"
+    },
+    "legacyImage": "القضايا-العسكرية.jpg"
+  },
+  {
+    "id": 36,
+    "slug": "drug-cases",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا الإدمان والمخدرات",
+      "en": "Drug and Addiction Cases"
+    },
+    "legacyImage": "قضايا-الادمان-والمخدرات.jpg"
+  },
+  {
+    "id": 37,
+    "slug": "accident-cases",
+    "category": "individuals",
+    "title": {
+      "ar": "قضايا الحوادث",
+      "en": "Accident Cases"
+    },
+    "legacyImage": "قضايا-الحوادث.jpg"
+  },
+  {
+    "id": 38,
+    "slug": "mergers-acquisitions",
+    "category": "business",
+    "title": {
+      "ar": "خدمات قانونية في الاستحواذ والدمج",
+      "en": "Mergers and Acquisitions"
+    },
+    "legacyImage": "خدمات-قانونية-في-الاستحواذ-والدمج.jpg"
+  },
+  {
+    "id": 39,
+    "slug": "sports-disputes",
+    "category": "disputes",
+    "title": {
+      "ar": "المنازعات الرياضية",
+      "en": "Sports Disputes"
+    },
+    "legacyImage": "المنازاعات-الرياضية.jpg"
+  },
+  {
+    "id": 40,
+    "slug": "legal-opinions",
+    "category": "business",
+    "title": {
+      "ar": "خدمات الرأي القانوني المتخصص",
+      "en": "Specialised Legal Opinions"
+    },
+    "legacyImage": null
+  },
+  {
+    "id": 41,
+    "slug": "telecommunications-cases",
+    "category": "disputes",
+    "title": {
+      "ar": "قضايا الاتصالات",
+      "en": "Telecommunications Cases"
+    },
+    "legacyImage": "قضايا-الاتصلات.jpg"
+  },
+  {
+    "id": 42,
+    "slug": "transport-cases",
+    "category": "disputes",
+    "title": {
+      "ar": "قضايا النقل البري والبحري والجوي",
+      "en": "Land, Sea and Air Transport Cases"
+    },
+    "legacyImage": "قضايا-النقل-البري-والبحري-والجوي.jpg"
+  },
+  {
+    "id": 43,
+    "slug": "attestation",
+    "category": "documents",
+    "title": {
+      "ar": "خدمات التصديق",
+      "en": "Attestation Services"
+    },
+    "legacyImage": "خدمات-التصديق.jpg"
+  },
+  {
+    "id": 44,
+    "slug": "private-notary-services",
+    "category": "documents",
+    "title": {
+      "ar": "خدمات كاتب العدل الخاص",
+      "en": "Private Notary Services"
+    },
+    "legacyImage": "خدمات-كاتب-العدل-الخاص.jpg"
+  },
+  {
+    "id": 45,
+    "slug": "deportation-cases",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا الإبعاد",
+      "en": "Deportation Cases"
+    },
+    "legacyImage": null
+  },
+  {
+    "id": 46,
+    "slug": "money-laundering",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا غسيل الأموال",
+      "en": "Money Laundering Cases"
+    },
+    "legacyImage": "قضايا-غسيل-الاموال.jpg"
+  },
+  {
+    "id": 47,
+    "slug": "defamation",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا تشويه السمعة",
+      "en": "Defamation Cases"
+    },
+    "legacyImage": "قضايا-تشوية-السمعة.jpg"
+  },
+  {
+    "id": 48,
+    "slug": "forgery",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا التزوير",
+      "en": "Forgery Cases"
+    },
+    "legacyImage": "قضايا-التزوير.jpg"
+  },
+  {
+    "id": 49,
+    "slug": "involuntary-manslaughter",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا القتل الخطأ",
+      "en": "Involuntary Manslaughter Cases"
+    },
+    "legacyImage": "قضايا-القتل-الخطأ.jpg"
+  },
+  {
+    "id": 50,
+    "slug": "weapons-cases",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا السلاح للشركات والأفراد",
+      "en": "Weapons Cases for Companies and Individuals"
+    },
+    "legacyImage": "قضايا-السلاح-للشركات-والافراد.jpg"
+  },
+  {
+    "id": 51,
+    "slug": "cryptocurrency",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا العملات المشفرة",
+      "en": "Cryptocurrency Cases"
+    },
+    "legacyImage": "قضايا-العملات-المشفرة.jpg"
+  },
+  {
+    "id": 52,
+    "slug": "fraud",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا النصب والاحتيال",
+      "en": "Fraud Cases"
+    },
+    "legacyImage": "قضايا-النصب-والاحتيال.jpg"
+  },
+  {
+    "id": 53,
+    "slug": "breach-of-trust",
+    "category": "criminal",
+    "title": {
+      "ar": "قضايا خيانة الأمانة",
+      "en": "Breach of Trust Cases"
+    },
+    "legacyImage": "قضايا-خيانة-الأمانة.jpg"
+  }
+]

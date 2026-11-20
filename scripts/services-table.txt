@@ -1,0 +1,53 @@
+1|corporate-business-law|business|Corporate and Business Law
+2|litigation-dispute-resolution|disputes|Litigation and Dispute Resolution
+3|contract-drafting|business|Drafting Contracts and Legal Documents
+4|real-estate-law|disputes|Real Estate Law and Property Disputes
+5|labour-employment-law|individuals|Labour and Employment Law
+6|criminal-cases|criminal|Criminal Cases
+7|debt-collection|disputes|Debt Collection and Financial Claims
+8|insurance-claims|disputes|Insurance Claims
+9|claims-against-banks|disputes|Claims Against Banks
+10|intellectual-property|business|Intellectual Property Protection
+11|notarization-legal-notices|documents|Notarization and Legal Notices
+12|legal-consultations|business|Legal Consultations for Companies and Individuals
+13|court-representation|disputes|Litigation and Client Representation Before the Courts
+14|commercial-cases|disputes|Commercial Cases
+15|civil-cases|disputes|Civil Cases
+16|pleading-courts-committees|disputes|Pleading Before Courts and Committees
+17|enforcement-rights-recovery|disputes|Enforcement and Recovery of Rights
+18|appeals-cassation|disputes|Appeals and Cassation
+19|family-personal-status|individuals|Personal Status and Family Cases
+20|inheritance-estates|individuals|Inheritance and Estate Cases
+21|rental-disputes|disputes|Rental Disputes
+22|arbitration|disputes|Arbitration
+23|banking-cases|disputes|Banking Cases
+24|medical-malpractice|individuals|Medical Malpractice Cases
+25|insolvency-bankruptcy|business|Insolvency and Bankruptcy
+26|administrative-cases|disputes|Administrative Cases
+27|cybercrime|criminal|Cybercrime
+28|company-formation-licensing|business|Company Formation and Licensing
+29|legal-translation|documents|Certified Legal Translation
+30|business-investor-services|business|Legal Services for Business People and Investors
+31|premium-services-hnwi|business|Premium Legal Services for High-Net-Worth Business People
+32|private-services-hnwi|business|Private Legal Services for High-Net-Worth Business People
+33|family-business|business|Legal Consultancy for Family Businesses
+34|international-business|business|Legal Consultancy for International Business
+35|military-cases|criminal|Military Cases
+36|drug-cases|criminal|Drug and Addiction Cases
+37|accident-cases|individuals|Accident Cases
+38|mergers-acquisitions|business|Mergers and Acquisitions
+39|sports-disputes|disputes|Sports Disputes
+40|legal-opinions|business|Specialised Legal Opinions
+41|telecommunications-cases|disputes|Telecommunications Cases
+42|transport-cases|disputes|Land, Sea and Air Transport Cases
+43|attestation|documents|Attestation Services
+44|private-notary-services|documents|Private Notary Services
+45|deportation-cases|criminal|Deportation Cases
+46|money-laundering|criminal|Money Laundering Cases
+47|defamation|criminal|Defamation Cases
+48|forgery|criminal|Forgery Cases
+49|involuntary-manslaughter|criminal|Involuntary Manslaughter Cases
+50|weapons-cases|criminal|Weapons Cases for Companies and Individuals
+51|cryptocurrency|criminal|Cryptocurrency Cases
+52|fraud|criminal|Fraud Cases
+53|breach-of-trust|criminal|Breach of Trust Cases

@@ -1,0 +1,283 @@
+/*
+ * Motion system — CSS only (no JavaScript animation libraries).
+ *
+ * Rules:
+ *  - Only transform / opacity / clip-path are animated (GPU-friendly, no layout shift).
+ *  - Scroll reveals use scroll-driven animations (animation-timeline: view()). Browsers
+ *    without support simply show the content — nothing is ever hidden by default.
+ *  - The hero H1 (an LCP candidate) is never faded from opacity 0; it only slides.
+ *  - Everything is disabled under prefers-reduced-motion (see globals.css).
+ */
+
+@keyframes jh-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes jh-rise {
+  from {
+    transform: translateY(32px) scale(0.98);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes jh-slide-up {
+  from {
+    transform: translateY(14px);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes jh-line-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes jh-hero-zoom {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+@keyframes jh-shine {
+  from {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  to {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+@keyframes jh-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes jh-marquee-rtl {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
+@keyframes jh-pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+@keyframes jh-glow {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+@keyframes jh-header-solid {
+  to {
+    background-color: rgb(7 20 39 / 0.98);
+    box-shadow: 0 10px 30px -10px rgb(0 0 0 / 0.55);
+  }
+}
+@keyframes jh-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* ---- Entrance (on page load) ---- */
+.anim-in {
+  animation: jh-fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+/* LCP-safe: moves into place but is visible from the first frame. */
+.anim-slide {
+  animation: jh-slide-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.anim-line {
+  transform-origin: var(--line-origin, left);
+  animation: jh-line-grow 0.9s 0.25s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+[dir='rtl'] .anim-line {
+  --line-origin: right;
+}
+/* Desktop only: on phones the hero image is the LCP element; keep it static there. */
+@media (min-width: 768px) {
+  .hero-media {
+    animation: jh-hero-zoom 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+
+/* ---- Scroll reveals ---- */
+@supports (animation-timeline: view()) {
+  /* Transform-only (no fade): text keeps full contrast at every point of the animation. */
+  .reveal {
+    animation: jh-rise linear both;
+    animation-timeline: view();
+    animation-range: entry 5% cover 28%;
+  }
+  /* Stagger children of a grid: later cards finish a little later. */
+  .reveal-stagger > * {
+    animation: jh-rise linear both;
+    animation-timeline: view();
+    animation-range: entry 5% cover 25%;
+  }
+  .reveal-stagger > *:nth-child(3n + 2) {
+    animation-range: entry 10% cover 30%;
+  }
+  .reveal-stagger > *:nth-child(3n + 3) {
+    animation-range: entry 15% cover 35%;
+  }
+  .reveal-line {
+    transform-origin: var(--line-origin, left);
+    animation: jh-line-grow linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 40%;
+  }
+  [dir='rtl'] .reveal-line {
+    --line-origin: right;
+  }
+
+  /* Header becomes solid with a deeper shadow once the page scrolls. */
+  .header-scroll {
+    animation: jh-header-solid linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 140px;
+  }
+
+  /* Reading progress bar (articles and services). */
+  .reading-progress {
+    transform-origin: var(--line-origin, left);
+    animation: jh-progress linear both;
+    animation-timeline: scroll(root);
+  }
+  [dir='rtl'] .reading-progress {
+    --line-origin: right;
+  }
+}
+
+/* ---- Hover / ambient effects ---- */
+.shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.35), transparent);
+  transform: translateX(-120%) skewX(-20deg);
+  pointer-events: none;
+}
+.shine:hover::after,
+.shine:focus-visible::after {
+  animation: jh-shine 0.9s ease;
+}
+
+.card-gold {
+  position: relative;
+}
+.card-gold::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 3px;
+  z-index: 1;
+  background: linear-gradient(90deg, var(--color-gold-600), var(--color-gold-300), var(--color-gold-600));
+  transform: scaleX(0);
+  transform-origin: var(--line-origin, left);
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+[dir='rtl'] .card-gold::before {
+  --line-origin: right;
+}
+.card-gold:hover::before,
+.card-gold:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.glow-orb {
+  animation: jh-glow 6s ease-in-out infinite;
+}
+
+/* Practice-area ticker. Content is duplicated once (aria-hidden) for a seamless loop. */
+.marquee {
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: jh-marquee 60s linear infinite;
+}
+[dir='rtl'] .marquee-track {
+  animation-name: jh-marquee-rtl;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+/* WhatsApp button: a soft ring that pulses a few times, then stops. */
+.pulse-ring::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: currentColor;
+  color: var(--color-whatsapp);
+  z-index: -1;
+  animation: jh-pulse-ring 2.2s 2s ease-out 4;
+}
+
+/* Smooth cross-document transitions (language switch, 404 → home) in supporting browsers. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.25s;
+}
+
+/* Without scroll-timeline support the progress bar stays hidden. */
+.reading-progress {
+  transform: scaleX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .pulse-ring::before,
+  .glow-orb,
+  .shine::after {
+    animation: none !important;
+  }
+  .marquee {
+    overflow-x: auto;
+  }
+}

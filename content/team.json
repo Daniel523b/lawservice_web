@@ -1,0 +1,8 @@
+[
+  { "id": "jassim-al-hammadi", "name": { "ar": "جاسم محمد الحمادي", "en": "Jasem Mohammed Alhammadi" }, "role": { "ar": "محامٍ", "en": "Advocate" }, "image": "team/jassim-al-hammadi" },
+  { "id": "daniel-elsadany", "name": { "ar": "دانيال السعدني", "en": "Daniel Elsadany" }, "role": { "ar": "شريك استراتيجي في المملكة المتحدة", "en": "Strategic Partner, United Kingdom" }, "image": "team/daniel-elsadany" },
+  { "id": "dorothy-elsadany", "name": { "ar": "دوروثي السعدني", "en": "Dorothy Elsadany" }, "role": { "ar": "مديرة مكتب المملكة المتحدة", "en": "UK Office Manager" }, "image": "team/dorothy-elsadany" },
+  { "id": "mahmoud-mabrouk", "name": { "ar": "محمود مبروك", "en": "Mahmoud Mabrouk" }, "role": { "ar": "مستشار قانوني", "en": "Legal Consultant" }, "image": "team/mahmoud-mabrouk" },
+  { "id": "mohamed-nasr", "name": { "ar": "محمد نصر", "en": "Mohamed Nasr" }, "role": { "ar": "مستشار قانوني", "en": "Legal Consultant" }, "image": null },
+  { "id": "lalaine", "name": { "ar": "LALAINE", "en": "Lalaine" }, "role": { "ar": "فريق المبيعات", "en": "Sales Team" }, "image": null }
+]

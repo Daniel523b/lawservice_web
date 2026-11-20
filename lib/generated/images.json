@@ -1,0 +1,618 @@
+{
+  "brand/logo-en": {
+    "width": 400,
+    "height": 321,
+    "widths": [
+      200,
+      400
+    ]
+  },
+  "brand/logo-ar": {
+    "width": 400,
+    "height": 321,
+    "widths": [
+      200,
+      400
+    ]
+  },
+  "hero/desktop": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      960,
+      1600
+    ]
+  },
+  "hero/mobile": {
+    "width": 480,
+    "height": 320,
+    "widths": [
+      480
+    ]
+  },
+  "home/about": {
+    "width": 800,
+    "height": 592,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "home/faq": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "home/partner": {
+    "width": 800,
+    "height": 720,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "home/meeting": {
+    "width": 1920,
+    "height": 1357,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "pages/about": {
+    "width": 800,
+    "height": 513,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/contact": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/articles": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/media-center": {
+    "width": 800,
+    "height": 534,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/attestation-services": {
+    "width": 800,
+    "height": 400,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/private-notary": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/legal-drafting": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/trademark": {
+    "width": 800,
+    "height": 537,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/trademark-monitoring": {
+    "width": 800,
+    "height": 450,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/internal-training": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/global-partners": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "pages/terms": {
+    "width": 800,
+    "height": 530,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "team/daniel-elsadany": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "team/dorothy-elsadany": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "team/jassim-al-hammadi": {
+    "width": 640,
+    "height": 800,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "team/mahmoud-mabrouk": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "services/corporate-business-law": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/litigation-dispute-resolution": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/contract-drafting": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/real-estate-law": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/labour-employment-law": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/criminal-cases": {
+    "width": 800,
+    "height": 450,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/debt-collection": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/insurance-claims": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/claims-against-banks": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/intellectual-property": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/notarization-legal-notices": {
+    "width": 800,
+    "height": 400,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/legal-consultations": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/court-representation": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/commercial-cases": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/civil-cases": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/pleading-courts-committees": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/enforcement-rights-recovery": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/appeals-cassation": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/family-personal-status": {
+    "width": 800,
+    "height": 530,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/inheritance-estates": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/rental-disputes": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/arbitration": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/banking-cases": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/medical-malpractice": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/insolvency-bankruptcy": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/administrative-cases": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/cybercrime": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/company-formation-licensing": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/legal-translation": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/business-investor-services": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/premium-services-hnwi": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/private-services-hnwi": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/family-business": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/international-business": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/military-cases": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/drug-cases": {
+    "width": 800,
+    "height": 450,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/accident-cases": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/mergers-acquisitions": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/sports-disputes": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/legal-opinions": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/telecommunications-cases": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/transport-cases": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/attestation": {
+    "width": 800,
+    "height": 600,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/private-notary-services": {
+    "width": 800,
+    "height": 400,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/deportation-cases": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/money-laundering": {
+    "width": 800,
+    "height": 450,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/defamation": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/forgery": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/involuntary-manslaughter": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/weapons-cases": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/cryptocurrency": {
+    "width": 800,
+    "height": 450,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/fraud": {
+    "width": 800,
+    "height": 533,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "services/breach-of-trust": {
+    "width": 800,
+    "height": 450,
+    "widths": [
+      400,
+      800
+    ]
+  }
+}

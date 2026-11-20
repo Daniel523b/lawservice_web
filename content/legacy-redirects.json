@@ -1,0 +1,294 @@
+[
+  {
+    "from": "/index.html",
+    "to": "/"
+  },
+  {
+    "from": "/about.html",
+    "to": "/about/"
+  },
+  {
+    "from": "/team.html",
+    "to": "/team/"
+  },
+  {
+    "from": "/services.html",
+    "to": "/services/"
+  },
+  {
+    "from": "/contact.html",
+    "to": "/contact/"
+  },
+  {
+    "from": "/articles.html",
+    "to": "/articles/"
+  },
+  {
+    "from": "/article1.html",
+    "to": "/articles/influencer-legal-risks-uae/"
+  },
+  {
+    "from": "/media-center.html",
+    "to": "/media-center/"
+  },
+  {
+    "from": "/news1.html",
+    "to": "/media-center/service-and-usage-charges-dubai/"
+  },
+  {
+    "from": "/news2.html",
+    "to": "/media-center/artificial-intelligence-legal-framework-uae/"
+  },
+  {
+    "from": "/news3.html",
+    "to": "/media-center/judicial-notifications-uae/"
+  },
+  {
+    "from": "/notary.html",
+    "to": "/attestation-services/"
+  },
+  {
+    "from": "/private-notary.html",
+    "to": "/private-notary/"
+  },
+  {
+    "from": "/legal-drafting.html",
+    "to": "/legal-drafting/"
+  },
+  {
+    "from": "/trademark.html",
+    "to": "/trademark/"
+  },
+  {
+    "from": "/trademark-monitoring.html",
+    "to": "/trademark-monitoring/"
+  },
+  {
+    "from": "/global-partners.html",
+    "to": "/global-partners/"
+  },
+  {
+    "from": "/internal-training.html",
+    "to": "/internal-training/"
+  },
+  {
+    "from": "/terms.html",
+    "to": "/terms/"
+  },
+  {
+    "from": "/en/index.html",
+    "to": "/en/"
+  },
+  {
+    "from": "/services/service-1.html",
+    "to": "/services/corporate-business-law/"
+  },
+  {
+    "from": "/services/service-2.html",
+    "to": "/services/litigation-dispute-resolution/"
+  },
+  {
+    "from": "/services/service-3.html",
+    "to": "/services/contract-drafting/"
+  },
+  {
+    "from": "/services/service-4.html",
+    "to": "/services/real-estate-law/"
+  },
+  {
+    "from": "/services/service-5.html",
+    "to": "/services/labour-employment-law/"
+  },
+  {
+    "from": "/services/service-6.html",
+    "to": "/services/criminal-cases/"
+  },
+  {
+    "from": "/services/service-7.html",
+    "to": "/services/debt-collection/"
+  },
+  {
+    "from": "/services/service-8.html",
+    "to": "/services/insurance-claims/"
+  },
+  {
+    "from": "/services/service-9.html",
+    "to": "/services/claims-against-banks/"
+  },
+  {
+    "from": "/services/service-10.html",
+    "to": "/services/intellectual-property/"
+  },
+  {
+    "from": "/services/service-11.html",
+    "to": "/services/notarization-legal-notices/"
+  },
+  {
+    "from": "/services/service-12.html",
+    "to": "/services/legal-consultations/"
+  },
+  {
+    "from": "/services/service-13.html",
+    "to": "/services/court-representation/"
+  },
+  {
+    "from": "/services/service-14.html",
+    "to": "/services/commercial-cases/"
+  },
+  {
+    "from": "/services/service-15.html",
+    "to": "/services/civil-cases/"
+  },
+  {
+    "from": "/services/service-16.html",
+    "to": "/services/pleading-courts-committees/"
+  },
+  {
+    "from": "/services/service-17.html",
+    "to": "/services/enforcement-rights-recovery/"
+  },
+  {
+    "from": "/services/service-18.html",
+    "to": "/services/appeals-cassation/"
+  },
+  {
+    "from": "/services/service-19.html",
+    "to": "/services/family-personal-status/"
+  },
+  {
+    "from": "/services/service-20.html",
+    "to": "/services/inheritance-estates/"
+  },
+  {
+    "from": "/services/service-21.html",
+    "to": "/services/rental-disputes/"
+  },
+  {
+    "from": "/services/service-22.html",
+    "to": "/services/arbitration/"
+  },
+  {
+    "from": "/services/service-23.html",
+    "to": "/services/banking-cases/"
+  },
+  {
+    "from": "/services/service-24.html",
+    "to": "/services/medical-malpractice/"
+  },
+  {
+    "from": "/services/service-25.html",
+    "to": "/services/insolvency-bankruptcy/"
+  },
+  {
+    "from": "/services/service-26.html",
+    "to": "/services/administrative-cases/"
+  },
+  {
+    "from": "/services/service-27.html",
+    "to": "/services/cybercrime/"
+  },
+  {
+    "from": "/services/service-28.html",
+    "to": "/services/company-formation-licensing/"
+  },
+  {
+    "from": "/services/service-29.html",
+    "to": "/services/legal-translation/"
+  },
+  {
+    "from": "/services/service-30.html",
+    "to": "/services/business-investor-services/"
+  },
+  {
+    "from": "/services/service-31.html",
+    "to": "/services/premium-services-hnwi/"
+  },
+  {
+    "from": "/services/service-32.html",
+    "to": "/services/private-services-hnwi/"
+  },
+  {
+    "from": "/services/service-33.html",
+    "to": "/services/family-business/"
+  },
+  {
+    "from": "/services/service-34.html",
+    "to": "/services/international-business/"
+  },
+  {
+    "from": "/services/service-35.html",
+    "to": "/services/military-cases/"
+  },
+  {
+    "from": "/services/service-36.html",
+    "to": "/services/drug-cases/"
+  },
+  {
+    "from": "/services/service-37.html",
+    "to": "/services/accident-cases/"
+  },
+  {
+    "from": "/services/service-38.html",
+    "to": "/services/mergers-acquisitions/"
+  },
+  {
+    "from": "/services/service-39.html",
+    "to": "/services/sports-disputes/"
+  },
+  {
+    "from": "/services/service-40.html",
+    "to": "/services/legal-opinions/"
+  },
+  {
+    "from": "/services/service-41.html",
+    "to": "/services/telecommunications-cases/"
+  },
+  {
+    "from": "/services/service-42.html",
+    "to": "/services/transport-cases/"
+  },
+  {
+    "from": "/services/service-43.html",
+    "to": "/services/attestation/"
+  },
+  {
+    "from": "/services/service-44.html",
+    "to": "/services/private-notary-services/"
+  },
+  {
+    "from": "/services/service-45.html",
+    "to": "/services/deportation-cases/"
+  },
+  {
+    "from": "/services/service-46.html",
+    "to": "/services/money-laundering/"
+  },
+  {
+    "from": "/services/service-47.html",
+    "to": "/services/defamation/"
+  },
+  {
+    "from": "/services/service-48.html",
+    "to": "/services/forgery/"
+  },
+  {
+    "from": "/services/service-49.html",
+    "to": "/services/involuntary-manslaughter/"
+  },
+  {
+    "from": "/services/service-50.html",
+    "to": "/services/weapons-cases/"
+  },
+  {
+    "from": "/services/service-51.html",
+    "to": "/services/cryptocurrency/"
+  },
+  {
+    "from": "/services/service-52.html",
+    "to": "/services/fraud/"
+  },
+  {
+    "from": "/services/service-53.html",
+    "to": "/services/breach-of-trust/"
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "currency": "AED",
+  "source": "legacy/notary.html (inline script)",
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "ar": "تصديق شهادة الزواج",
+        "en": "Attestation of marriage certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 2,
+      "name": {
+        "ar": "تصديق شهادات الوفاة",
+        "en": "Attestation of death certificates"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 3,
+      "name": {
+        "ar": "تصديق شهادات الطلاق",
+        "en": "Attestation of divorce certificates"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 4,
+      "name": {
+        "ar": "تصديق نسخة جواز السفر",
+        "en": "Attestation of passport copy"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 5,
+      "name": {
+        "ar": "تصديق على التوكيل الرسمي (للاستخدام في الخارج فقط)",
+        "en": "Attestation of power of attorney (for use abroad only)"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 6,
+      "name": {
+        "ar": "تصديق الدرجة العلمية",
+        "en": "Attestation of academic degree"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 7,
+      "name": {
+        "ar": "تصديق الشهادات والسجلات المدرسية",
+        "en": "Attestation of school certificates and records"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 8,
+      "name": {
+        "ar": "تصديق الشهادة التعليمية",
+        "en": "Attestation of educational certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 9,
+      "name": {
+        "ar": "تصديق شهادة الدبلوم",
+        "en": "Attestation of diploma certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 10,
+      "name": {
+        "ar": "شهادة دبلوم الدراسات العليا",
+        "en": "Postgraduate diploma certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 11,
+      "name": {
+        "ar": "شهادة التخرج",
+        "en": "Graduation certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 12,
+      "name": {
+        "ar": "تصديق على شهادة الدبلوم المتقدم",
+        "en": "Attestation of advanced diploma certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 13,
+      "name": {
+        "ar": "تصديق شهادة درجة الدكتوراه",
+        "en": "Attestation of doctorate (PhD) certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 14,
+      "name": {
+        "ar": "تصديق الاتفاقيات التجارية / المتبادلة",
+        "en": "Attestation of commercial / mutual agreements"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 15,
+      "name": {
+        "ar": "تصديق الشهادة الطبية",
+        "en": "Attestation of medical certificate"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 16,
+      "name": {
+        "ar": "تصديق على شهادات حسن السيرة والسلوك",
+        "en": "Attestation of good conduct certificates"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 17,
+      "name": {
+        "ar": "خطاب موافقة على سفر الأطفال إلى الخارج",
+        "en": "Consent letter for children travelling abroad"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 18,
+      "name": {
+        "ar": "تصديق على تصريح السفر للقاصرين",
+        "en": "Attestation of travel permit for minors"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 19,
+      "name": {
+        "ar": "إقرار الضمان الاجتماعي",
+        "en": "Social security declaration"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 20,
+      "name": {
+        "ar": "تصديق على كشف الدرجات",
+        "en": "Attestation of transcript of grades"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 21,
+      "name": {
+        "ar": "إقرار الكفالة",
+        "en": "Sponsorship declaration"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 22,
+      "name": {
+        "ar": "تصديق على عقد الهبة",
+        "en": "Attestation of gift deed"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 23,
+      "name": {
+        "ar": "إقرار بتغطية نفقات الدراسة",
+        "en": "Declaration of covering study expenses"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 24,
+      "name": {
+        "ar": "تصديق رخصة القيادة",
+        "en": "Attestation of driving licence"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 25,
+      "name": {
+        "ar": "إقرار الخادمة بعدم وجود علاقة",
+        "en": "Domestic worker’s declaration of no relationship"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 26,
+      "name": {
+        "ar": "تصديق شهادة حسن السيرة والسلوك",
+        "en": "Attestation of good conduct certificate (declaration)"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 27,
+      "name": {
+        "ar": "تصديق شهادات الميلاد",
+        "en": "Attestation of birth certificates"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 28,
+      "name": {
+        "ar": "التصديق على الوصية الأخيرة",
+        "en": "Attestation of last will"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 29,
+      "name": {
+        "ar": "تصديق إثبات الوصية",
+        "en": "Attestation of probate of will"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 30,
+      "name": {
+        "ar": "إقرار وثائق الإفلاس",
+        "en": "Declaration of bankruptcy documents"
+      },
+      "type": {
+        "ar": "نسخة طبق الأصل",
+        "en": "True copy"
+      },
+      "fee": 350
+    },
+    {
+      "id": 31,
+      "name": {
+        "ar": "تصديق وثائق سفر الحيوانات الأليفة",
+        "en": "Attestation of pet travel documents"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    },
+    {
+      "id": 32,
+      "name": {
+        "ar": "تصديق شهادة عدم وجود مانع",
+        "en": "Attestation of no-objection certificate"
+      },
+      "type": {
+        "ar": "إقرار / شهادة خطية",
+        "en": "Declaration / affidavit"
+      },
+      "fee": 1050
+    }
+  ]
+}
