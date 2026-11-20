@@ -1,5 +1,5 @@
 import { ContactForm } from './ContactForm';
-import { MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from './icons';
+import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from './icons';
 import { whatsappUrl } from '@/lib/contact-form';
 import { getDictionary, type Locale } from '@/lib/i18n';
 import { business } from '@/lib/site';
@@ -57,6 +57,16 @@ export function ContactSection({ locale, pageTitle, location, id = 'contact' }: 
                   <span className="text-navy-900 group-hover:text-gold-700 font-bold">{business.email}</span>
                 </span>
               </a>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="bg-navy-900 text-gold-300 grid h-11 w-11 shrink-0 place-items-center rounded-full text-lg">
+                <ClockIcon />
+              </span>
+              <span>
+                <span className="text-muted block text-sm">{t.contact.hours}</span>
+                <span className="text-navy-900 block font-bold">{business.hours.label[locale]}</span>
+                <span className="text-muted block text-[0.95rem]">{business.hours.closed[locale]}</span>
+              </span>
             </li>
             {business.offices.map((o) => (
               <li key={o.id} className="flex items-start gap-3">

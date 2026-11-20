@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { WhatsAppIcon } from './icons';
 import { whatsappUrl } from '@/lib/contact-form';
 import type { Dictionary } from '@/lib/i18n';
@@ -9,29 +9,23 @@ export interface AttestationItem {
   id: number;
   name: string;
   type: string;
-  fee: number;
 }
 
 interface Props {
   items: AttestationItem[];
   t: Dictionary['attestation'];
-  locale: string;
 }
 
 /**
- * Fee list with selectable rows and an indicative total. Rendered as a real
- * table on the server (works without JS); selection is progressive enhancement.
+ * Document list with selectable rows that builds a WhatsApp request. No prices
+ * are shown (client decision, 2026-11-20). Rendered as a real table on the
+ * server (works without JS); selection is progressive enhancement.
  */
-export function AttestationCalculator({ items, t, locale }: Props) {
+export function AttestationCalculator({ items, t }: Props) {
   const [selected, setSelected] = useState<Set<number>>(new Set());
-  const fmt = useMemo(() => new Intl.NumberFormat(locale === 'ar' ? 'ar-AE' : 'en-AE'), [locale]);
 
   const chosen = items.filter((i) => selected.has(i.id));
-  const total = chosen.reduce((sum, i) => sum + i.fee, 0);
-  const message =
-    chosen.length > 0
-      ? [t.waIntro, '', ...chosen.map((i) => `- ${i.name} | ${i.type} | ${i.fee} ${t.currency}`), '', `${t.total}: ${total} ${t.currency}`].join('\n')
-      : '';
+  const message = chosen.length > 0 ? [t.waIntro, '', ...chosen.map((i) => `- ${i.name} | ${i.type}`)].join('\n') : '';
 
   const toggle = (id: number) =>
     setSelected((prev) => {
@@ -48,7 +42,7 @@ export function AttestationCalculator({ items, t, locale }: Props) {
       </h2>
       <p className="text-muted mt-2 text-sm">{t.note}</p>
       <div className="border-navy-900/10 mt-4 overflow-x-auto rounded-2xl border bg-white shadow-[var(--shadow-card)]">
-        <table className="w-full min-w-[560px] border-collapse text-start text-[0.95rem]">
+        <table className="w-full min-w-[480px] border-collapse text-start text-[0.95rem]">
           <caption className="sr-only">{t.caption}</caption>
           <thead className="bg-navy-900 text-white">
             <tr>
@@ -60,9 +54,6 @@ export function AttestationCalculator({ items, t, locale }: Props) {
               </th>
               <th scope="col" className="px-4 py-3 text-start font-bold">
                 {t.type}
-              </th>
-              <th scope="col" className="px-4 py-3 text-end font-bold">
-                {t.fee}
               </th>
             </tr>
           </thead>
@@ -86,7 +77,6 @@ export function AttestationCalculator({ items, t, locale }: Props) {
                     </label>
                   </td>
                   <td className="text-muted px-4 py-2.5">{item.type}</td>
-                  <td className="text-navy-900 px-4 py-2.5 text-end font-bold tabular-nums">{fmt.format(item.fee)}</td>
                 </tr>
               );
             })}
@@ -100,7 +90,7 @@ export function AttestationCalculator({ items, t, locale }: Props) {
         {chosen.length ? (
           <>
             <p className="text-lg">
-              {t.total}: <strong className="text-gold-300 tabular-nums">{fmt.format(total)}</strong> {t.currency}
+              {t.selected}: <strong className="text-gold-300 tabular-nums">{chosen.length}</strong>
             </p>
             <a
               href={whatsappUrl(message)}

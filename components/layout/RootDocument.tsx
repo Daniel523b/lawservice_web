@@ -3,6 +3,7 @@ import { Analytics } from '@/components/analytics/Analytics';
 import { ConsentBanner } from '@/components/analytics/ConsentBanner';
 import { cormorant, tajawal } from '@/lib/fonts';
 import { getDictionary, type Locale, localeMeta } from '@/lib/i18n';
+import { localePath } from '@/lib/routes';
 import { GTM_ID } from '@/lib/site';
 import { FloatingContact } from './FloatingContact';
 import { SiteFooter } from './SiteFooter';
@@ -28,7 +29,7 @@ export function RootDocument({ locale, children }: { locale: Locale; children: R
         </main>
         <SiteFooter locale={locale} />
         <FloatingContact locale={locale} />
-        <ConsentBanner labels={t.consent} />
+        <ConsentBanner labels={t.consent} policyHref={localePath(locale, '/privacy/')} />
         <Analytics gtmId={GTM_ID} language={locale} />
       </body>
     </html>

@@ -17,9 +17,9 @@ async function sitemapUrls(request: import('@playwright/test').APIRequestContext
 
 test('sitemap lists every page in both languages', async ({ request }) => {
   const urls = await sitemapUrls(request);
-  expect(urls.length).toBe(148); // 74 pages × 2 languages
-  expect(urls.filter((u) => u.startsWith('/en/')).length).toBe(74);
-  expect(urls.filter((u) => /^\/(en\/)?services\/[^/]+\/$/.test(u)).length).toBe(106);
+  expect(urls.length).toBe(146); // 73 pages × 2 languages
+  expect(urls.filter((u) => u.startsWith('/en/')).length).toBe(73);
+  expect(urls.filter((u) => /^\/(en\/)?services\/[^/]+\/$/.test(u)).length).toBe(104);
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain(`Sitemap: ${ORIGIN}/sitemap.xml`);
   expect(robots).not.toMatch(/Disallow: \/\s*$/m);

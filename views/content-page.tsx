@@ -38,7 +38,8 @@ export function contentPageRoute(locale: Locale) {
       const t = getDictionary(locale);
       const doc = loadDoc(locale, 'pages', page);
       const path = paths.page(page);
-      const isService = page !== 'terms' && page !== 'internal-training' && page !== 'global-partners';
+      const isService = !['terms', 'privacy', 'internal-training', 'global-partners'].includes(page);
+      const isLegal = page === 'terms' || page === 'privacy';
       const related = cp.related.map((s) => getService(s)).filter((s) => s !== undefined);
 
       return (
@@ -67,11 +68,10 @@ export function contentPageRoute(locale: Locale) {
             {cp.widget === 'attestation' ? (
               <AttestationCalculator
                 t={t.attestation}
-                locale={locale}
-                items={attestation.items.map((i) => ({ id: i.id, name: i.name[locale], type: i.type[locale], fee: i.fee }))}
+                items={attestation.items.map((i) => ({ id: i.id, name: i.name[locale], type: i.type[locale] }))}
               />
             ) : null}
-            {page !== 'terms' ? <TopicCta locale={locale} topic={doc.title} /> : null}
+            {!isLegal ? <TopicCta locale={locale} topic={doc.title} /> : null}
           </div>
 
           {related.length ? (
@@ -93,7 +93,7 @@ export function contentPageRoute(locale: Locale) {
             </section>
           ) : null}
           <CtaBand locale={locale} />
-          {page !== 'terms' ? <ContactSection locale={locale} pageTitle={doc.title} location="content_page" /> : null}
+          {!isLegal ? <ContactSection locale={locale} pageTitle={doc.title} location="content_page" /> : null}
         </>
       );
     },

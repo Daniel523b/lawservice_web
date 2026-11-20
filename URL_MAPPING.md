@@ -21,7 +21,7 @@ Rules applied in addition to the table:
 | 10 | `/news2.html` | `/media-center/artificial-intelligence-legal-framework-uae/` | `/en/media-center/artificial-intelligence-legal-framework-uae/` |  |
 | 11 | `/news3.html` | `/media-center/judicial-notifications-uae/` | `/en/media-center/judicial-notifications-uae/` |  |
 | 12 | `/notary.html` | `/attestation-services/` | `/en/attestation-services/` |  |
-| 13 | `/private-notary.html` | `/private-notary/` | `/en/private-notary/` |  |
+| 13 | `/private-notary.html` | `/services/notarization-legal-notices/` | `/en/services/notarization-legal-notices/` | Page removed 2026-11-20 (no private-notary licence) |
 | 14 | `/legal-drafting.html` | `/legal-drafting/` | `/en/legal-drafting/` |  |
 | 15 | `/trademark.html` | `/trademark/` | `/en/trademark/` |  |
 | 16 | `/trademark-monitoring.html` | `/trademark-monitoring/` | `/en/trademark-monitoring/` |  |
@@ -72,7 +72,7 @@ Rules applied in addition to the table:
 | 61 | `/services/service-41.html` | `/services/telecommunications-cases/` | `/en/services/telecommunications-cases/` | Telecommunications Cases |
 | 62 | `/services/service-42.html` | `/services/transport-cases/` | `/en/services/transport-cases/` | Land, Sea and Air Transport Cases |
 | 63 | `/services/service-43.html` | `/services/attestation/` | `/en/services/attestation/` | Attestation Services |
-| 64 | `/services/service-44.html` | `/services/private-notary-services/` | `/en/services/private-notary-services/` | Private Notary Services |
+| 64 | `/services/service-44.html` | `/services/notarization-legal-notices/` | `/en/services/notarization-legal-notices/` | Private Notary Services — removed 2026-11-20, redirected |
 | 65 | `/services/service-45.html` | `/services/deportation-cases/` | `/en/services/deportation-cases/` | Deportation Cases |
 | 66 | `/services/service-46.html` | `/services/money-laundering/` | `/en/services/money-laundering/` | Money Laundering Cases |
 | 67 | `/services/service-47.html` | `/services/defamation/` | `/en/services/defamation/` | Defamation Cases |

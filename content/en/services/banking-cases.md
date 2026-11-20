@@ -13,7 +13,6 @@ Jasem Alhammadi Advocates & Legal Consultants provides specialised legal service
 
 We work in accordance with the current banking and financial laws and regulations, including:
 
-- Federal Decree-Law No. (14) of 2018 regarding the Central Bank and the Regulation of Financial Institutions and Activities, as amended
 - The laws and regulations of the Central Bank of the UAE on loans, financing and the protection of customers' rights
 - Regulations on credit cards, financial obligations and judicial collection
 

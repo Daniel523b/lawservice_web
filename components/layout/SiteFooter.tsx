@@ -1,9 +1,10 @@
 import Link from 'next/link';
-import { MailIcon, MapPinIcon, PhoneIcon, socialIcons } from '@/components/icons';
+import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, socialIcons } from '@/components/icons';
 import { getService } from '@/lib/content';
 import { getDictionary, type Locale } from '@/lib/i18n';
 import { localePath, paths } from '@/lib/routes';
 import { business } from '@/lib/site';
+import { PrivacySettingsButton } from './PrivacySettingsButton';
 
 const FOOTER_SERVICES = ['corporate-business-law', 'criminal-cases', 'real-estate-law', 'family-personal-status', 'labour-employment-law', 'arbitration'];
 
@@ -18,6 +19,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
     { label: t.nav.articles, href: l(paths.articles) },
     { label: t.nav.mediaCenter, href: l(paths.mediaCenter) },
     { label: t.nav.terms, href: l(paths.page('terms')) },
+    { label: t.nav.privacy, href: l(paths.page('privacy')) },
     { label: t.nav.contact, href: l(paths.contact) },
   ];
 
@@ -78,6 +80,13 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 {business.email}
               </a>
             </li>
+            <li className="flex gap-2">
+              <ClockIcon className="text-gold-400 mt-1.5 shrink-0" />
+              <span>
+                <span className="block">{business.hours.label[locale]}</span>
+                <span className="block text-sm leading-6">{business.hours.closed[locale]}</span>
+              </span>
+            </li>
             {business.offices.map((o) => (
               <li key={o.id} className="flex gap-2">
                 <MapPinIcon className="text-gold-400 mt-1.5 shrink-0" />
@@ -129,6 +138,9 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             © {year} {business.name[locale]} — {t.footer.rights}.
           </p>
           <p className="mt-1">{t.footer.disclaimer}</p>
+          <p className="mt-2">
+            <PrivacySettingsButton label={t.consent.label} />
+          </p>
         </div>
       </div>
     </footer>

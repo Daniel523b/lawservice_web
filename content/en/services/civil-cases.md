@@ -30,7 +30,7 @@ Civil cases are not merely disagreements between parties; they are often decisiv
 
 ## Jasem Alhammadi's experience in civil cases
 
-The firm has more than 20 years of legal experience, allowing it to provide integrated and innovative solutions for all types of civil case, with a commitment to achieving the best results for our clients.
+The firm has more than 10 years of legal experience, allowing it to provide integrated and innovative solutions for all types of civil case, with a commitment to achieving the best results for our clients.
 
 Strengths and key services:
 

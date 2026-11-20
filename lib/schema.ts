@@ -23,6 +23,12 @@ export function legalServiceSchema(locale: Locale) {
     email: business.email,
     areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
     knowsLanguage: ['ar', 'en'],
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: business.hours.days.map((d) => `https://schema.org/${d}`),
+      opens: business.hours.opens,
+      closes: business.hours.closes,
+    },
     ...(dubai ? { address: { '@type': 'PostalAddress', ...dubai } } : {}),
     hasMap: business.mapUrl,
     sameAs: business.social.map((s) => s.url),

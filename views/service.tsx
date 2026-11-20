@@ -25,11 +25,7 @@ type Params = { params: Promise<{ slug: string }> };
 const SEE_ALSO: Record<string, { path: string; label: Record<Locale, string> }> = {
   attestation: {
     path: paths.page('attestation-services'),
-    label: { ar: 'اطّلع على قائمة رسوم خدمات التصديق', en: 'See the attestation services fee list' },
-  },
-  'private-notary-services': {
-    path: paths.page('private-notary'),
-    label: { ar: 'المزيد عن خدمات كاتب العدل الخاص', en: 'More about our private notary services' },
+    label: { ar: 'اطّلع على قائمة مستندات التصديق', en: 'See the list of documents we attest' },
   },
   'contract-drafting': {
     path: paths.page('legal-drafting'),

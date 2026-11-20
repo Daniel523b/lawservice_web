@@ -57,7 +57,7 @@ const ar: HomeContent = {
       },
       {
         heading: 'نحو التميز القانوني',
-        text: 'في مكتبنا، نؤمن بأن الاستشارات القانونية ليست مجرد خدمة، بل شراكة استراتيجية نحو النجاح والريادة. وبخبرة تمتد لأكثر من 20 عاماً، نقدم حلولاً قانونية مبتكرة تحمي مصالح عملائنا وتدعم طموحاتهم. ويضم فريقنا نخبة من المتخصصين الذين يجمعون بين الخبرة القانونية والتفكير الاستراتيجي، كما نعتمد أحدث التقنيات ونظم المعلومات القانونية لتقديم استشارات دقيقة وآمنة ومتطورة. نحن لا نكتفي بالتعامل مع الحاضر، بل نستعد للمستقبل، ونسعى دائماً لأن نكون في طليعة المؤسسات القانونية الداعمة لمسيرة التنمية ورؤية دولة الإمارات العربية المتحدة. اعلم لكي تسلم… لأن في القانون حياة.',
+        text: 'في مكتبنا، نؤمن بأن الاستشارات القانونية ليست مجرد خدمة، بل شراكة استراتيجية نحو النجاح والريادة. وبخبرة تمتد لأكثر من 10 سنوات، نقدم حلولاً قانونية مبتكرة تحمي مصالح عملائنا وتدعم طموحاتهم. ويضم فريقنا نخبة من المتخصصين الذين يجمعون بين الخبرة القانونية والتفكير الاستراتيجي، كما نعتمد أحدث التقنيات ونظم المعلومات القانونية لتقديم استشارات دقيقة وآمنة ومتطورة. نحن لا نكتفي بالتعامل مع الحاضر، بل نستعد للمستقبل، ونسعى دائماً لأن نكون في طليعة المؤسسات القانونية الداعمة لمسيرة التنمية ورؤية دولة الإمارات العربية المتحدة. اعلم لكي تسلم… لأن في القانون حياة.',
       },
     ],
   },
@@ -133,7 +133,7 @@ const en: HomeContent = {
       },
       {
         heading: 'Towards legal excellence',
-        text: 'We believe legal advice is not merely a service but a strategic partnership for success. With more than 20 years of experience, we provide innovative legal solutions that protect our clients’ interests and support their ambitions. Our specialists combine legal expertise with strategic thinking, and we use modern technology and legal information systems to deliver accurate, secure and up-to-date advice. We prepare not only for the present but for the future, and strive to be at the forefront of legal institutions supporting the development and vision of the United Arab Emirates. Know the law and stay safe — because in law there is life.',
+        text: 'We believe legal advice is not merely a service but a strategic partnership for success. With more than 10 years of experience, we provide innovative legal solutions that protect our clients’ interests and support their ambitions. Our specialists combine legal expertise with strategic thinking, and we use modern technology and legal information systems to deliver accurate, secure and up-to-date advice. We prepare not only for the present but for the future, and strive to be at the forefront of legal institutions supporting the development and vision of the United Arab Emirates. Know the law and stay safe — because in law there is life.',
       },
     ],
   },

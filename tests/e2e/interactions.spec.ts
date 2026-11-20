@@ -64,13 +64,13 @@ test.describe('desktop navigation', () => {
   test('dropdowns open by click/keyboard and close on Escape', async ({ page }) => {
     const errors = trackConsole(page);
     await page.goto('/en/');
-    const services = page.getByRole('button', { name: 'Services' });
+    const services = page.getByRole('button', { name: 'Services', exact: true });
     await expect(services).toHaveAttribute('aria-expanded', 'false');
     await services.click();
     await expect(services).toHaveAttribute('aria-expanded', 'true');
     const panel = page.locator('#nav-panel-services');
     await expect(panel).toBeVisible();
-    await expect(panel.getByRole('link')).toHaveCount(54); // 53 services + "View all"
+    await expect(panel.getByRole('link')).toHaveCount(53); // 52 services + "View all"
     await page.keyboard.press('Escape');
     await expect(panel).toBeHidden();
     await expect(services).toBeFocused();
@@ -162,14 +162,17 @@ test.describe('contact actions', () => {
     expect(errors).toEqual([]);
   });
 
-  test('attestation calculator totals selections and builds a quote', async ({ page }) => {
+  test('attestation list builds a WhatsApp request without prices', async ({ page }) => {
     await page.goto('/en/attestation-services/');
-    await expect(page.getByText('Select one or more services')).toBeVisible();
+    await expect(page.getByText('Select one or more documents')).toBeVisible();
     await page.getByLabel('Attestation of marriage certificate').check();
     await page.getByLabel('Attestation of last will').check();
-    await expect(page.getByText(/Total:\s*1,400\s*AED/)).toBeVisible();
-    const href = await page.getByRole('link', { name: 'Request a quote on WhatsApp' }).getAttribute('href');
-    expect(decodeURIComponent(href!)).toContain('Attestation of last will');
+    await expect(page.getByText('Documents selected: 2')).toBeVisible();
+    await expect(page.locator('main')).not.toContainText('AED');
+    const href = await page.getByRole('link', { name: 'Send request on WhatsApp' }).getAttribute('href');
+    const text = new URL(href!).searchParams.get('text') ?? '';
+    expect(text).toContain('Attestation of last will');
+    expect(text).not.toMatch(/AED|\d{3}/);
   });
 
   test('FAQ accordions work without JavaScript errors', async ({ page }) => {

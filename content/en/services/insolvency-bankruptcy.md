@@ -14,7 +14,6 @@ Jasem Alhammadi Advocates & Legal Consultants provides specialised legal service
 Insolvency and bankruptcy in the UAE are governed by federal laws designed to protect the rights of debtors and creditors alike, notably:
 
 - Federal Decree-Law No. (19) of 2019 on Insolvency, as amended, most recently by Cabinet Resolution No. (47) of 2021
-- Federal Decree-Law No. (51) of 2023 promulgating the Financial Restructuring and Bankruptcy Law
 - The executive regulations on civil insolvency and the related judicial procedures
 - Laws on the protection of creditors, debt management and the rights of the parties concerned
 - Guidance on financial restructuring and voluntary settlement for debtors

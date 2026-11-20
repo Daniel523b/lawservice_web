@@ -20,10 +20,11 @@ const FORCE = process.argv.includes('--force');
 const services = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'services.json'), 'utf8'));
 
 /** Services whose legacy image never existed get a neutral, on-brand fallback. */
+/** Services without a legacy image, keyed by slug. */
 const SERVICE_FALLBACK = {
-  31: 'WPS图片打印_Picture 12_20260413171721.png',
-  40: '17.jpg',
-  45: '42.jpg',
+  'premium-services-hnwi': 'WPS图片打印_Picture 12_20260413171721.png',
+  'legal-opinions': '17.jpg',
+  'deportation-cases': '42.jpg',
 };
 
 /** key → { src, widths, quality? } */
@@ -41,7 +42,6 @@ const jobs = {
   'pages/articles': { src: '36.jpg', widths: [400, 800] },
   'pages/media-center': { src: '27.jpg', widths: [400, 800] },
   'pages/attestation-services': { src: '41.jpg', widths: [400, 800] },
-  'pages/private-notary': { src: '29.jpg', widths: [400, 800] },
   'pages/legal-drafting': { src: '37.jpg', widths: [400, 800] },
   'pages/trademark': { src: '31.jpg', widths: [400, 800] },
   'pages/trademark-monitoring': { src: '24.jpg', widths: [400, 800] },
@@ -56,7 +56,7 @@ const jobs = {
 const perCategory = {};
 for (const s of services) {
   const position = (perCategory[s.category] = (perCategory[s.category] ?? -1) + 1);
-  const src = s.legacyImage || SERVICE_FALLBACK[s.id];
+  const src = s.legacyImage || SERVICE_FALLBACK[s.slug];
   if (!src) throw new Error(`No image for service ${s.id}`);
   jobs[`services/${s.slug}`] = { src, widths: [400, 800], category: s.category, position };
 }
@@ -148,6 +148,42 @@ async function run() {
       .composite([{ input: emblem, gravity: 'center' }])
       .png()
       .toFile(out);
+    written++;
+  }
+
+  // favicon.ico (requested automatically by browsers and crawlers): an ICO container holding 16/32/48 px PNGs.
+  const ico = path.join(ROOT, 'public', 'favicon.ico');
+  if (!fresh(ico, logoSrc)) {
+    const sizes = [16, 32, 48];
+    const pngs = [];
+    for (const size of sizes) {
+      const emblem = await sharp(logoSrc)
+        .extract({ left: 1250, top: 0, width: 3173, height: 3250 })
+        .resize({ width: Math.round(size * 0.86), height: Math.round(size * 0.86), fit: 'contain', background: '#0B1F3A00' })
+        .toBuffer();
+      pngs.push(
+        await sharp({ create: { width: size, height: size, channels: 4, background: '#0B1F3A' } })
+          .composite([{ input: emblem, gravity: 'center' }])
+          .png()
+          .toBuffer(),
+      );
+    }
+    const header = Buffer.alloc(6 + 16 * sizes.length);
+    header.writeUInt16LE(0, 0);
+    header.writeUInt16LE(1, 2);
+    header.writeUInt16LE(sizes.length, 4);
+    let offset = header.length;
+    sizes.forEach((size, i) => {
+      const e = 6 + i * 16;
+      header.writeUInt8(size, e);
+      header.writeUInt8(size, e + 1);
+      header.writeUInt16LE(1, e + 4);
+      header.writeUInt16LE(32, e + 6);
+      header.writeUInt32LE(pngs[i].length, e + 8);
+      header.writeUInt32LE(offset, e + 12);
+      offset += pngs[i].length;
+    });
+    fs.writeFileSync(ico, Buffer.concat([header, ...pngs]));
     written++;
   }
 

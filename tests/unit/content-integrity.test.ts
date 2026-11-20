@@ -25,10 +25,10 @@ const allDocs = () =>
   ]);
 
 describe('registry', () => {
-  it('has all 53 legacy services with unique slugs and both titles', () => {
-    expect(services).toHaveLength(53);
-    expect(new Set(services.map((s) => s.slug)).size).toBe(53);
-    expect(services.map((s) => s.id)).toEqual(Array.from({ length: 53 }, (_, i) => i + 1));
+  it('has all 52 services with unique slugs and both titles', () => {
+    expect(services).toHaveLength(52);
+    expect(new Set(services.map((s) => s.slug)).size).toBe(52);
+    expect(services.map((s) => s.id)).toEqual(Array.from({ length: 52 }, (_, i) => i + 1));
     for (const s of services) {
       expect(s.title.ar).toMatch(ARABIC);
       expect(s.title.en).not.toMatch(ARABIC);

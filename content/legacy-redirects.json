@@ -49,7 +49,7 @@
   },
   {
     "from": "/private-notary.html",
-    "to": "/private-notary/"
+    "to": "/services/notarization-legal-notices/"
   },
   {
     "from": "/legal-drafting.html",
@@ -253,7 +253,7 @@
   },
   {
     "from": "/services/service-44.html",
-    "to": "/services/private-notary-services/"
+    "to": "/services/notarization-legal-notices/"
   },
   {
     "from": "/services/service-45.html",

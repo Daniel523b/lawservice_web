@@ -103,14 +103,6 @@
       800
     ]
   },
-  "pages/private-notary": {
-    "width": 800,
-    "height": 600,
-    "widths": [
-      400,
-      800
-    ]
-  },
   "pages/legal-drafting": {
     "width": 800,
     "height": 533,
@@ -530,14 +522,6 @@
   "services/attestation": {
     "width": 800,
     "height": 600,
-    "widths": [
-      400,
-      800
-    ]
-  },
-  "services/private-notary-services": {
-    "width": 800,
-    "height": 400,
     "widths": [
       400,
       800

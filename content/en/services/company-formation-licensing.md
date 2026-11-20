@@ -13,7 +13,6 @@ Jasem Alhammadi Advocates & Legal Consultants provides specialised services in c
 
 Company formation in the UAE is governed by a number of laws and regulations, notably:
 
-- Federal Decree-Law No. (32) of 2021 on Commercial Companies, as amended, which sets out the types of company, the conditions for formation and the liabilities of partners
 - The local laws of each emirate, including Dubai, Abu Dhabi and Sharjah, regulating commercial and professional licences
 - Free zone regulations, which govern foreign companies and facilitate the establishment of branches or subsidiaries with tax exemptions and investment incentives
 

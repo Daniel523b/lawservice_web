@@ -28,14 +28,12 @@ The firm's team has broad experience across different areas of arbitration, incl
 - Drafting arbitration agreements and including clear arbitration clauses in contracts
 - Representing clients before domestic and international arbitral tribunals
 - Following up and enforcing arbitral awards efficiently and promptly
-- Partnerships with leading arbitration centres such as DIAC, ADCCAC and TAHKEEM
 
 ## Why choose Jasem Alhammadi for arbitration?
 
 - **Broad experience:** locally and internationally, across many business sectors
 - **Practical, effective solutions:** for a prompt decision and the best possible outcome
 - **Confidentiality and transparency:** protecting clients' interests at every stage of the dispute
-- **Strong relationships:** with arbitration centres
 
 ## Arbitration with the firm, step by step
 

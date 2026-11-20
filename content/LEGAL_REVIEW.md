@@ -8,24 +8,25 @@ The English site is a new translation of the Arabic legacy content; the Arabic t
 |---|---|---|
 | Home (legacy) | Counters: +250 awards, +25 qualified lawyers, +10,000 clients, 99% successful cases | **Not rendered.** No evidence; 6 people listed on the team page |
 | Home (legacy) | Six 5-star testimonials (Arabic, English, German, French) | **Not rendered.** No source; appear to be placeholders |
-| Home, about, civil cases | "More than 20 years" of experience | Conflicts with "more than 10 years" (about body, home FAQ, attestation service). Kept as written — confirm one figure |
+| Home, about, civil cases | "More than 20 years" of experience | **Resolved 2026-11-20:** client confirmed "more than 10 years"; all "20 years" statements changed (both languages) |
 | Home, about, team | "One of the best law firms / best lawyers in Dubai/UAE" | Superlatives may not be permitted in advocates' advertising |
-| Arbitration service | "Partnerships with leading arbitration centres such as DIAC, ADCCAC and TAHKEEM" | Confirm a formal relationship exists; ADCCAC was replaced by arbitrateAD (2024) |
+| Arbitration service | "Partnerships with leading arbitration centres such as DIAC, ADCCAC and TAHKEEM" | **Removed 2026-11-20 (client decision)**: the partnership line and the "strong relationships with arbitration centres" line were deleted (both languages) |
 | About | "Clients can follow their cases electronically" | Confirm such a client portal exists |
 | Contact / footer | Dubai office "in cooperation with Sterling Legal Consultancy" | Confirm the arrangement and the address may be advertised |
-| Private notary, attestation | "Licensed private notary", "licensed and approved firm in Dubai" | Confirm the private-notary licence under Dubai Law No. 4 of 2013 |
+| Private notary, attestation | "Licensed private notary", "licensed and approved firm in Dubai" | **Removed 2026-11-20 (client decision)**: the firm has no private-notary licence. The private-notary page and service 44 were deleted; `/private-notary.html` and `/services/service-44.html` now redirect to `/services/notarization-legal-notices/` |
 | Legal drafting | "Working with our partners in the UAE and the United Kingdom" | Confirm |
-| Internal training | Named testimonial from an intern (Dany Hanna, University of Birmingham) | Confirm written consent to publish his name |
-| Attestation fee list | 32 fees (AED 350 / 1,050) | Taken from the legacy page's script; confirm they are current. The page states they are indicative |
-| About / contact | "Available around the clock" (24/7) | Terms clause 8 says working hours are Sun–Fri 11:00–17:00. Align the two statements |
+| Internal training | Named testimonial from an intern (Dany Hanna, University of Birmingham) | **Removed 2026-11-20 (client decision)**: the "Our trainees" section was deleted (both languages) |
+| Attestation fee list | 32 fees (AED 350 / 1,050) | **Removed 2026-11-20 (client decision)**: all prices were removed; the page is now a document list that sends a WhatsApp request without prices |
+| Privacy policy (new page, 2026-11-20) | Drafted from what the site actually does (no form storage, WhatsApp hand-off, consent-gated Google analytics). Retention period is stated generally | **Needs review** against the UAE PDPL (Federal Decree-Law 45/2021) and the firm's actual retention practice before launch |
+| About / contact | "Available around the clock" (24/7) | **Resolved 2026-11-20**: the client confirmed Mon–Sat 09:00–18:00, Sunday closed. The 24/7 wording was replaced on about/contact, terms clause 8 updated, hours shown on the contact section, footer and in JSON-LD |
 
 ## 2. Possibly outdated legal references
 
 | Where | Reference | Note |
 |---|---|---|
-| Banking cases | Federal Law No. (10) of 1980 | **Updated 2026-11-20** (both languages) to Federal Decree-Law No. (14) of 2018 on the Central Bank and the Regulation of Financial Institutions and Activities — please confirm |
-| Company formation & licensing | Commercial Companies Law No. (2) of 2015 | **Updated 2026-11-20** to Federal Decree-Law No. (32) of 2021 on Commercial Companies — please confirm |
-| Insolvency & bankruptcy | Federal Law No. (9) of 2016 on Bankruptcy | **Updated 2026-11-20** to Federal Decree-Law No. (51) of 2023 promulgating the Financial Restructuring and Bankruptcy Law — please confirm |
+| Banking cases | Federal Law No. (10) of 1980 | **Removed 2026-11-20 (client decision)**: the law citation line was deleted (both languages) |
+| Company formation & licensing | Commercial Companies Law No. (2) of 2015 | **Removed 2026-11-20 (client decision)**: the law citation line was deleted (both languages) |
+| Insolvency & bankruptcy | Federal Law No. (9) of 2016 on Bankruptcy | **Removed 2026-11-20 (client decision)**: the law citation line was deleted (both languages) |
 | All pages citing amended laws | "as amended, most recently by …" | Re-check that the latest amendment cited is still current |
 
 ## 3. Corrections made to the Arabic source

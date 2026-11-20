@@ -431,16 +431,6 @@
   },
   {
     "id": 44,
-    "slug": "private-notary-services",
-    "category": "documents",
-    "title": {
-      "ar": "خدمات كاتب العدل الخاص",
-      "en": "Private Notary Services"
-    },
-    "legacyImage": "خدمات-كاتب-العدل-الخاص.jpg"
-  },
-  {
-    "id": 45,
     "slug": "deportation-cases",
     "category": "criminal",
     "title": {
@@ -450,7 +440,7 @@
     "legacyImage": null
   },
   {
-    "id": 46,
+    "id": 45,
     "slug": "money-laundering",
     "category": "criminal",
     "title": {
@@ -460,7 +450,7 @@
     "legacyImage": "قضايا-غسيل-الاموال.jpg"
   },
   {
-    "id": 47,
+    "id": 46,
     "slug": "defamation",
     "category": "criminal",
     "title": {
@@ -470,7 +460,7 @@
     "legacyImage": "قضايا-تشوية-السمعة.jpg"
   },
   {
-    "id": 48,
+    "id": 47,
     "slug": "forgery",
     "category": "criminal",
     "title": {
@@ -480,7 +470,7 @@
     "legacyImage": "قضايا-التزوير.jpg"
   },
   {
-    "id": 49,
+    "id": 48,
     "slug": "involuntary-manslaughter",
     "category": "criminal",
     "title": {
@@ -490,7 +480,7 @@
     "legacyImage": "قضايا-القتل-الخطأ.jpg"
   },
   {
-    "id": 50,
+    "id": 49,
     "slug": "weapons-cases",
     "category": "criminal",
     "title": {
@@ -500,7 +490,7 @@
     "legacyImage": "قضايا-السلاح-للشركات-والافراد.jpg"
   },
   {
-    "id": 51,
+    "id": 50,
     "slug": "cryptocurrency",
     "category": "criminal",
     "title": {
@@ -510,7 +500,7 @@
     "legacyImage": "قضايا-العملات-المشفرة.jpg"
   },
   {
-    "id": 52,
+    "id": 51,
     "slug": "fraud",
     "category": "criminal",
     "title": {
@@ -520,7 +510,7 @@
     "legacyImage": "قضايا-النصب-والاحتيال.jpg"
   },
   {
-    "id": 53,
+    "id": 52,
     "slug": "breach-of-trust",
     "category": "criminal",
     "title": {

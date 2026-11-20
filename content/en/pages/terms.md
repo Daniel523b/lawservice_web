@@ -48,7 +48,7 @@ Correspondence or communication through any other channel is not accepted, and n
 
 ## Clause 8: Working hours and receipt of requests
 
-The firm's official working hours are Sunday to Friday, from 11:00 a.m. to 5:00 p.m. Requests or enquiries received outside these hours are not handled except in emergencies requiring immediate action, as assessed by the firm's legal management.
+The firm's official working hours are Monday to Saturday, from 9:00 a.m. to 6:00 p.m.; Sunday is the official day off. Requests or enquiries received outside these hours are not handled except in emergencies requiring immediate action, as assessed by the firm's legal management.
 
 These arrangements ensure effective time management, the delivery of professional services within a disciplined timeframe, and the avoidance of overlapping work that could affect the quality of legal services.
 

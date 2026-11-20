@@ -1,10 +1,64 @@
 [
-  { "slug": "attestation-services", "image": "pages/attestation-services", "widget": "attestation", "related": ["attestation", "notarization-legal-notices", "legal-translation"], "legacy": "/notary.html" },
-  { "slug": "private-notary", "image": "pages/private-notary", "related": ["private-notary-services", "notarization-legal-notices"], "legacy": "/private-notary.html" },
-  { "slug": "legal-drafting", "image": "pages/legal-drafting", "related": ["contract-drafting", "legal-opinions"], "legacy": "/legal-drafting.html" },
-  { "slug": "trademark", "image": "pages/trademark", "related": ["intellectual-property"], "legacy": "/trademark.html" },
-  { "slug": "trademark-monitoring", "image": "pages/trademark-monitoring", "related": ["intellectual-property"], "legacy": "/trademark-monitoring.html" },
-  { "slug": "global-partners", "image": "pages/global-partners", "related": ["international-business"], "legacy": "/global-partners.html" },
-  { "slug": "internal-training", "image": "pages/internal-training", "related": [], "legacy": "/internal-training.html" },
-  { "slug": "terms", "image": "pages/terms", "related": [], "legacy": "/terms.html" }
+  {
+    "slug": "attestation-services",
+    "image": "pages/attestation-services",
+    "widget": "attestation",
+    "related": [
+      "attestation",
+      "notarization-legal-notices",
+      "legal-translation"
+    ],
+    "legacy": "/notary.html"
+  },
+  {
+    "slug": "legal-drafting",
+    "image": "pages/legal-drafting",
+    "related": [
+      "contract-drafting",
+      "legal-opinions"
+    ],
+    "legacy": "/legal-drafting.html"
+  },
+  {
+    "slug": "trademark",
+    "image": "pages/trademark",
+    "related": [
+      "intellectual-property"
+    ],
+    "legacy": "/trademark.html"
+  },
+  {
+    "slug": "trademark-monitoring",
+    "image": "pages/trademark-monitoring",
+    "related": [
+      "intellectual-property"
+    ],
+    "legacy": "/trademark-monitoring.html"
+  },
+  {
+    "slug": "global-partners",
+    "image": "pages/global-partners",
+    "related": [
+      "international-business"
+    ],
+    "legacy": "/global-partners.html"
+  },
+  {
+    "slug": "internal-training",
+    "image": "pages/internal-training",
+    "related": [],
+    "legacy": "/internal-training.html"
+  },
+  {
+    "slug": "terms",
+    "image": "pages/terms",
+    "related": [],
+    "legacy": "/terms.html"
+  },
+  {
+    "slug": "privacy",
+    "image": "pages/terms",
+    "related": [],
+    "legacy": ""
+  }
 ]

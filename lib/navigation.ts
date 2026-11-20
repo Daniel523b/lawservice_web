@@ -37,10 +37,10 @@ export function buildNavigation(locale: Locale): NavItem[] {
     },
     {
       id: 'notary',
-      label: t.nav.privateNotary,
+      label: t.nav.attestation,
       links: [
-        { label: t.nav.privateNotary, href: l(paths.page('private-notary')) },
         { label: t.nav.attestation, href: l(paths.page('attestation-services')) },
+        { label: t.nav.notarization, href: l(paths.service('notarization-legal-notices')) },
         { label: t.nav.legalDrafting, href: l(paths.page('legal-drafting')) },
       ],
     },

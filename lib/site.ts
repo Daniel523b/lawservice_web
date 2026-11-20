@@ -21,6 +21,14 @@ export const business = {
   whatsapp: '971564668807',
   /** Confirmed by the client on 2026-11-20. */
   email: 'Daniel@lawservice.ae',
+  /** Official working hours, confirmed by the client on 2026-11-20: Monday–Saturday 09:00–18:00, Sunday closed. */
+  hours: {
+    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    opens: '09:00',
+    closes: '18:00',
+    label: { ar: 'من الاثنين إلى السبت، 9:00 صباحًا – 6:00 مساءً', en: 'Monday to Saturday, 9:00 a.m. – 6:00 p.m.' },
+    closed: { ar: 'الأحد: عطلة', en: 'Sunday: closed' },
+  },
   offices: [
     {
       id: 'dubai',
